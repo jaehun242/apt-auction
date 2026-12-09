@@ -97,7 +97,11 @@
           ]
         }
       },
-      "analysisPolicyVersion": 2
+      "analysisPolicyVersion": 2,
+      "apartmentNameFingerprint": "4e8fef7d67fdd41ad421",
+      "apartmentName": "아파트명 확인 필요",
+      "apartmentNameSource": "unavailable",
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.306Z"
     },
     "B000210:20080130025092:2": {
       "itemFingerprint": "fe3a3ca959a0dc44d05f",
@@ -199,7 +203,7 @@
       "apartmentNameFingerprint": "3eb1ae0f2c2553b09eff",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:29.610Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:3": {
       "itemFingerprint": "9ac02687094b30a9ea3c",
@@ -313,7 +317,7 @@
       "apartmentNameFingerprint": "67ffcdba70f03a41dd8e",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:35.680Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:4": {
       "itemFingerprint": "e362ced411211ce1d8cc",
@@ -415,7 +419,7 @@
       "apartmentNameFingerprint": "307eeb79a333daea9c82",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:41.808Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:5": {
       "itemFingerprint": "b143ccad586e239fc219",
@@ -517,7 +521,7 @@
       "apartmentNameFingerprint": "892b5c6408635f70a6ef",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:47.768Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:6": {
       "itemFingerprint": "2d810727a7e37144c9e2",
@@ -619,7 +623,7 @@
       "apartmentNameFingerprint": "3285d9ea9ec527291d3b",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:53.662Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:7": {
       "itemFingerprint": "07b9861a47cae0985eee",
@@ -721,7 +725,7 @@
       "apartmentNameFingerprint": "ff8bf888fea8a9759dee",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:59.719Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:8": {
       "itemFingerprint": "92d3e77bd9e27052bc00",
@@ -835,7 +839,7 @@
       "apartmentNameFingerprint": "e6962615951644e42592",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:05.126Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:9": {
       "itemFingerprint": "14de3dba6c847a9d1811",
@@ -937,7 +941,7 @@
       "apartmentNameFingerprint": "038fa4beb6b06d95a32d",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:11.696Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:10": {
       "itemFingerprint": "ef52ce026b733f4f6ba4",
@@ -1022,7 +1026,7 @@
       "apartmentNameFingerprint": "6273c7e58d24819f6f4d",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:17.764Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:11": {
       "itemFingerprint": "579ed64628879f3a1247",
@@ -1124,7 +1128,7 @@
       "apartmentNameFingerprint": "c587cf9f20bd6f7c39a6",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:23.360Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:12": {
       "itemFingerprint": "87daa87356902b693324",
@@ -1209,7 +1213,7 @@
       "apartmentNameFingerprint": "7254f00831e0e088dfbc",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:29.504Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:13": {
       "itemFingerprint": "e8b7f9b401f41b06c089",
@@ -1311,7 +1315,7 @@
       "apartmentNameFingerprint": "c19608567e8d36daea08",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:35.805Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:14": {
       "itemFingerprint": "0e7e64ea71953219bf2b",
@@ -1413,7 +1417,7 @@
       "apartmentNameFingerprint": "5c96fa9cd533028b47bf",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:41.704Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.758Z"
     },
     "B000210:20080130025092:15": {
       "itemFingerprint": "728eb9142aeca9d7ab53",
@@ -1539,7 +1543,7 @@
       "apartmentNameFingerprint": "35b0acd1caeea31e5221",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:46.935Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.759Z"
     },
     "B000210:20110130028497:1": {
       "itemFingerprint": "25f832646837ce237d4d",
@@ -23068,7 +23072,7 @@
       "apartmentNameFingerprint": "ab2cb442df4c23fe9587",
       "apartmentName": "아남하이츠4",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:47.386Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.760Z"
     },
     "B000414:20240130004620:3": {
       "itemFingerprint": "0f417d19e514e449e4ef",
@@ -29637,9 +29641,9 @@
       "analysisPolicyVersion": 2
     },
     "B000210:20250130101733:1": {
-      "itemFingerprint": "77c81bf0be9dd61be4ad",
-      "checkedAt": "2026-11-24T05:52:37.597Z",
-      "sourceVersion": "566A00E5AC19061E68FF7161A49BB10A:20261124:20261209",
+      "itemFingerprint": "fb000ef3e2a34fc8523a",
+      "checkedAt": "2026-12-09T06:25:49.185Z",
+      "sourceVersion": "110A9A93AC19061F3559F169C46F9972:20261124:20261209",
       "documents": {
         "detail": {
           "available": true,
@@ -29699,7 +29703,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T05:52:37.597Z",
+          "checkedAt": "2026-12-09T06:25:49.185Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -30338,8 +30342,8 @@
       "analysisPolicyVersion": 2
     },
     "B000210:20250130104108:1": {
-      "itemFingerprint": "2910c73e0294800a1191",
-      "checkedAt": "2026-11-24T05:52:58.755Z",
+      "itemFingerprint": "fafef947b8e133d08988",
+      "checkedAt": "2026-12-09T06:25:54.052Z",
       "sourceVersion": "F36F5D84AC1906E657195EA85DC4406F:20261124:20261209",
       "documents": {
         "detail": {
@@ -30404,7 +30408,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T05:52:58.755Z",
+          "checkedAt": "2026-12-09T06:25:54.052Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -30969,9 +30973,9 @@
       "analysisPolicyVersion": 2
     },
     "B000210:20260130100088:1": {
-      "itemFingerprint": "61506da21e1d962bc3fb",
-      "checkedAt": "2026-11-24T05:53:06.143Z",
-      "sourceVersion": "87531F22AC1906E619B87AE2CCFD2F58:20261124:20261209",
+      "itemFingerprint": "9dadbc160724532e789f",
+      "checkedAt": "2026-12-09T06:25:58.057Z",
+      "sourceVersion": "110B8EA7AC1906DA031004575DCC6758:20261124:20261209",
       "documents": {
         "detail": {
           "available": true,
@@ -31031,7 +31035,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T05:53:06.143Z",
+          "checkedAt": "2026-12-09T06:25:58.057Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -31050,9 +31054,9 @@
       "analysisPolicyVersion": 2
     },
     "B000210:20260130100316:1": {
-      "itemFingerprint": "cb20be172ee18035a712",
-      "checkedAt": "2026-11-24T05:53:27.021Z",
-      "sourceVersion": "566BD229AC19061E68FF716158F369B6:20261124:20261209",
+      "itemFingerprint": "386bc378391ebbe277ea",
+      "checkedAt": "2026-12-09T06:26:10.877Z",
+      "sourceVersion": "110BEF1EAC19061E6EF04EEC49FD53B0:20261124:20261209",
       "documents": {
         "detail": {
           "available": true,
@@ -31110,7 +31114,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T05:53:27.021Z",
+          "checkedAt": "2026-12-09T06:26:10.877Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -45653,7 +45657,7 @@
       "apartmentNameFingerprint": "ad8b9db085c276449db1",
       "apartmentName": "라이온스아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:15.460Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:43.735Z"
     },
     "B000215:20250130051611:1": {
       "itemFingerprint": "72b61308deb19cb3ab21",
@@ -62150,8 +62154,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20240130107659:2": {
-      "itemFingerprint": "c4d5e164f79c7d30c0a2",
-      "checkedAt": "2026-11-26T04:02:57.713Z",
+      "itemFingerprint": "d29983442bc854603b5e",
+      "checkedAt": "2026-12-09T06:28:20.238Z",
       "sourceVersion": "EFC4F5BDAC19861E48B5C18BDE35FB25:20260811:20261209",
       "documents": {
         "detail": {
@@ -62216,7 +62220,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:57.713Z",
+          "checkedAt": "2026-12-09T06:28:20.238Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -62684,7 +62688,7 @@
       "apartmentNameFingerprint": "e76236efbe841999f9ba",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:47.385Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.759Z"
     },
     "B000414:20250130001888:2": {
       "itemFingerprint": "dd875bd317e8bc8b1aec",
@@ -62769,7 +62773,7 @@
       "apartmentNameFingerprint": "ae6550b26aca61741c59",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:47.385Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.759Z"
     },
     "B000414:20250130002218:1": {
       "itemFingerprint": "6738791197eadb350183",
@@ -63303,8 +63307,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20250130003396:1": {
-      "itemFingerprint": "f767a83da6353078f46b",
-      "checkedAt": "2026-11-26T04:03:04.157Z",
+      "itemFingerprint": "0cbf06edd23c0eba9029",
+      "checkedAt": "2026-12-09T06:28:29.211Z",
       "sourceVersion": "7FAEEAF1AC19861F6F4B08D7A6D66911:20260908:20261209",
       "documents": {
         "detail": {
@@ -63363,7 +63367,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:04.157Z",
+          "checkedAt": "2026-12-09T06:28:29.211Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -63878,7 +63882,7 @@
       "apartmentNameFingerprint": "6b57e88ea811954af195",
       "apartmentName": "현지호칭\"\"파크맨션",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:47.385Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.759Z"
     },
     "B000414:20250130101296:1": {
       "itemFingerprint": "fcbf8683b51b256ba87e",
@@ -65266,8 +65270,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20250130101933:1": {
-      "itemFingerprint": "811a468c17c73e008617",
-      "checkedAt": "2026-11-26T04:03:13.414Z",
+      "itemFingerprint": "c213492814e90d1d0844",
+      "checkedAt": "2026-12-09T06:28:35.824Z",
       "sourceVersion": "848CC37CAC1986DA014252578A8316D3:20260909:20261209",
       "documents": {
         "detail": {
@@ -65326,7 +65330,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:13.414Z",
+          "checkedAt": "2026-12-09T06:28:35.824Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -65859,8 +65863,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20250130102041:1": {
-      "itemFingerprint": "9a32010385cb9eb9bb82",
-      "checkedAt": "2026-11-26T04:03:19.347Z",
+      "itemFingerprint": "1a53a7a9c9bc71392548",
+      "checkedAt": "2026-12-09T06:28:45.315Z",
       "sourceVersion": "8478DD4AAC19861E02C46D4F71F01A6A:20260909:20261209",
       "documents": {
         "detail": {
@@ -65919,7 +65923,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:19.347Z",
+          "checkedAt": "2026-12-09T06:28:45.315Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -67241,8 +67245,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100040:1": {
-      "itemFingerprint": "cdae52564391b0fe6424",
-      "checkedAt": "2026-11-26T04:03:25.754Z",
+      "itemFingerprint": "72a138ba9453aa6855d0",
+      "checkedAt": "2026-12-09T06:28:51.317Z",
       "sourceVersion": "849BB4A1AC1986DA014252570D6A5639:20260909:20261209",
       "documents": {
         "detail": {
@@ -67301,7 +67305,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:25.754Z",
+          "checkedAt": "2026-12-09T06:28:51.317Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -67478,8 +67482,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100283:1": {
-      "itemFingerprint": "e655e2be495f7cd05fef",
-      "checkedAt": "2026-11-26T04:03:45.558Z",
+      "itemFingerprint": "6e9435b8a21df15b7a7e",
+      "checkedAt": "2026-12-09T06:29:18.178Z",
       "sourceVersion": "892CD39CAC19861F6F4B08D78B6A31B9:20260910:20261209",
       "documents": {
         "detail": {
@@ -67538,7 +67542,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:45.558Z",
+          "checkedAt": "2026-12-09T06:29:18.178Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -97838,9 +97842,9 @@
       "analysisPolicyVersion": 2
     },
     "B000210:20260130100273:1": {
-      "itemFingerprint": "827b0c4c5855a2b18ffa",
-      "checkedAt": "2026-11-24T05:53:22.167Z",
-      "sourceVersion": "33BD8003AC1906DA430C51D8FEFC28DD:20261124:20261209",
+      "itemFingerprint": "f28c2a7c4bf181742ac2",
+      "checkedAt": "2026-12-09T06:26:03.976Z",
+      "sourceVersion": "110BE0E8AC19061E6EF04EECBBD10F20:20261124:20261209",
       "documents": {
         "detail": {
           "available": true,
@@ -97904,7 +97908,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T05:53:22.167Z",
+          "checkedAt": "2026-12-09T06:26:03.976Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -98034,9 +98038,9 @@
       "analysisPolicyVersion": 2
     },
     "B000210:20260130100495:1": {
-      "itemFingerprint": "ae51368839a484f8cf77",
-      "checkedAt": "2026-11-24T05:53:37.851Z",
-      "sourceVersion": "2EC39173AC1906DA430C51D809832E0B:20261124:20261209",
+      "itemFingerprint": "3af6342894b4d2fa34b8",
+      "checkedAt": "2026-12-09T06:26:16.837Z",
+      "sourceVersion": "110C359BAC19061F3559F169728875A4:20261124:20261209",
       "documents": {
         "detail": {
           "available": true,
@@ -98100,7 +98104,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T05:53:37.851Z",
+          "checkedAt": "2026-12-09T06:26:16.837Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -98892,8 +98896,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130003820:1": {
-      "itemFingerprint": "e9e973291c028efab945",
-      "checkedAt": "2026-11-24T05:59:23.640Z",
+      "itemFingerprint": "d73fd814319bd89602ac",
+      "checkedAt": "2026-12-09T06:27:01.455Z",
       "sourceVersion": "3289720AAC1986DB0F04F3BEA79B30DA:20261013:20261209",
       "documents": {
         "detail": {
@@ -98958,7 +98962,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T05:59:23.640Z",
+          "checkedAt": "2026-12-09T06:27:01.455Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -98990,8 +98994,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130003967:1": {
-      "itemFingerprint": "eb153c25eced9aaa14e0",
-      "checkedAt": "2026-11-24T05:59:29.733Z",
+      "itemFingerprint": "0e60bd2e469ce8c35b5c",
+      "checkedAt": "2026-12-09T06:27:07.321Z",
       "sourceVersion": "3288B26CAC19861F23D813F28261EF29:20261013:20261209",
       "documents": {
         "detail": {
@@ -99050,7 +99054,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T05:59:29.733Z",
+          "checkedAt": "2026-12-09T06:27:07.321Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -99229,8 +99233,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130022506:1": {
-      "itemFingerprint": "d39ca1202cb5ea8b2db2",
-      "checkedAt": "2026-11-24T06:00:06.403Z",
+      "itemFingerprint": "69813d242329a1288c5c",
+      "checkedAt": "2026-12-09T06:27:23.154Z",
       "sourceVersion": "ECC1F92CAC19861E0A4823BC26E6CA1C:20260929:20261209",
       "documents": {
         "detail": {
@@ -99289,7 +99293,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T06:00:06.403Z",
+          "checkedAt": "2026-12-09T06:27:23.154Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -99308,8 +99312,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130022530:1": {
-      "itemFingerprint": "8a801d18345cacc7fb40",
-      "checkedAt": "2026-11-24T06:00:09.607Z",
+      "itemFingerprint": "5298b8af07890182b558",
+      "checkedAt": "2026-12-09T06:27:26.158Z",
       "sourceVersion": "06229711AC19861E466DA70022AB519B:20261123:20261209",
       "documents": {
         "detail": {
@@ -99368,7 +99372,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T06:00:09.607Z",
+          "checkedAt": "2026-12-09T06:27:26.158Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -99387,8 +99391,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130022559:1": {
-      "itemFingerprint": "ea5d847dc7701f5f0884",
-      "checkedAt": "2026-11-24T06:00:12.428Z",
+      "itemFingerprint": "a54c0adb732890eae3a0",
+      "checkedAt": "2026-12-09T06:27:29.159Z",
       "sourceVersion": "ECBED7E5AC19861F552C2280AAE17308:20260929:20261209",
       "documents": {
         "detail": {
@@ -99447,7 +99451,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T06:00:12.428Z",
+          "checkedAt": "2026-12-09T06:27:29.159Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -99466,8 +99470,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130022560:1": {
-      "itemFingerprint": "fa71596f500a48685b1f",
-      "checkedAt": "2026-11-24T06:00:15.844Z",
+      "itemFingerprint": "088d1cec572b5e9cac77",
+      "checkedAt": "2026-12-09T06:27:34.494Z",
       "sourceVersion": "4281F4C6AC1986DB6AA892F656169A2C:20261016:20261209",
       "documents": {
         "detail": {
@@ -99528,7 +99532,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T06:00:15.844Z",
+          "checkedAt": "2026-12-09T06:27:34.494Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -99547,8 +99551,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130022672:1": {
-      "itemFingerprint": "9f55a09ad4f627a379a7",
-      "checkedAt": "2026-11-24T06:00:17.531Z",
+      "itemFingerprint": "12d4b41f6d40ea6d63df",
+      "checkedAt": "2026-12-09T06:27:35.846Z",
       "sourceVersion": "342A3429AC19861F23D813F26CC0A8D4:20261013:20261209",
       "documents": {
         "detail": {
@@ -99613,7 +99617,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T06:00:17.531Z",
+          "checkedAt": "2026-12-09T06:27:35.846Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -99646,11 +99650,11 @@
       "apartmentNameFingerprint": "2242756fa035a43f28b2",
       "apartmentName": "한양아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:47.385Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.759Z"
     },
     "B000410:20260130001060:1": {
-      "itemFingerprint": "3428a6d5b723254cb6f5",
-      "checkedAt": "2026-11-26T04:02:37.303Z",
+      "itemFingerprint": "a56270209db6d56d19c1",
+      "checkedAt": "2026-12-09T06:27:58.271Z",
       "sourceVersion": "F23E2053AC19861F790AD107C3F709D8:20261119:20261209",
       "documents": {
         "detail": {
@@ -99709,7 +99713,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:37.303Z",
+          "checkedAt": "2026-12-09T06:27:58.271Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -99728,8 +99732,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20260130001074:1": {
-      "itemFingerprint": "bbdedc86b4e2702ef391",
-      "checkedAt": "2026-11-26T04:02:40.364Z",
+      "itemFingerprint": "dbc6a0da0f794d23f0f1",
+      "checkedAt": "2026-12-09T06:28:03.344Z",
       "sourceVersion": "F23E245BAC19861E17F0C13C0DD255FD:20261119:20261209",
       "documents": {
         "detail": {
@@ -99788,7 +99792,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:40.364Z",
+          "checkedAt": "2026-12-09T06:28:03.344Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -99807,8 +99811,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010267:1": {
-      "itemFingerprint": "9af260aef7c89a8e0061",
-      "checkedAt": "2026-11-26T04:02:43.167Z",
+      "itemFingerprint": "c2ce11a12dfb86a10821",
+      "checkedAt": "2026-12-09T06:28:07.002Z",
       "sourceVersion": "F23E1C30AC1986DB4D4A2C22F9E1A8AA:20261119:20261209",
       "documents": {
         "detail": {
@@ -99873,7 +99877,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:43.167Z",
+          "checkedAt": "2026-12-09T06:28:07.002Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -99984,8 +99988,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010337:1": {
-      "itemFingerprint": "3c9de21fe5d9c5c207d8",
-      "checkedAt": "2026-11-26T04:02:45.682Z",
+      "itemFingerprint": "b56f7c091d3322a28664",
+      "checkedAt": "2026-12-09T06:28:10.346Z",
       "sourceVersion": "F23E06F6AC1986DB4D4A2C22A3361F26:20261119:20261209",
       "documents": {
         "detail": {
@@ -100050,7 +100054,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:45.682Z",
+          "checkedAt": "2026-12-09T06:28:10.346Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -100082,8 +100086,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010355:1": {
-      "itemFingerprint": "650a9d9ea4c18e881bcb",
-      "checkedAt": "2026-11-26T04:02:48.398Z",
+      "itemFingerprint": "f94bc56ad6e07d4a96d6",
+      "checkedAt": "2026-12-09T06:28:13.218Z",
       "sourceVersion": "F23E0CAEAC19861E17F0C13C2B53EE5F:20261119:20261209",
       "documents": {
         "detail": {
@@ -100142,7 +100146,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:48.398Z",
+          "checkedAt": "2026-12-09T06:28:13.218Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -100259,8 +100263,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20250130101780:1": {
-      "itemFingerprint": "03462f3e26140bc77b2a",
-      "checkedAt": "2026-11-26T04:03:10.131Z",
+      "itemFingerprint": "b1d8df88bda40a4cefa6",
+      "checkedAt": "2026-12-09T06:28:32.120Z",
       "sourceVersion": "33E749C7AC19861E554938D96D512317:20261013:20261209",
       "documents": {
         "detail": {
@@ -100319,7 +100323,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:10.131Z",
+          "checkedAt": "2026-12-09T06:28:32.120Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -100338,8 +100342,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20250130102027:1": {
-      "itemFingerprint": "767b6220a5f92dd633b3",
-      "checkedAt": "2026-11-26T04:03:15.935Z",
+      "itemFingerprint": "821c17eace2bbfede286",
+      "checkedAt": "2026-12-09T06:28:38.913Z",
       "sourceVersion": "33CFD126AC19861F23D813F2201E1AFA:20261013:20261209",
       "documents": {
         "detail": {
@@ -100398,7 +100402,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:15.935Z",
+          "checkedAt": "2026-12-09T06:28:38.913Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -100417,8 +100421,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100042:1": {
-      "itemFingerprint": "532cca69a0217a695665",
-      "checkedAt": "2026-11-26T04:03:28.989Z",
+      "itemFingerprint": "75780c33384637ad900e",
+      "checkedAt": "2026-12-09T06:28:54.541Z",
       "sourceVersion": "39467E5DAC19861F23D813F2F0E71DD0:20261013:20261209",
       "documents": {
         "detail": {
@@ -100477,7 +100481,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:28.989Z",
+          "checkedAt": "2026-12-09T06:28:54.541Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -100496,8 +100500,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100066:1": {
-      "itemFingerprint": "f32fdc3337dd70b50027",
-      "checkedAt": "2026-11-26T04:03:32.089Z",
+      "itemFingerprint": "8f017d64b3f1a23bf79d",
+      "checkedAt": "2026-12-09T06:28:57.841Z",
       "sourceVersion": "34637A2BAC19861E554938D92BCBB503:20261012:20261209",
       "documents": {
         "detail": {
@@ -100556,7 +100560,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:32.089Z",
+          "checkedAt": "2026-12-09T06:28:57.841Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -100575,8 +100579,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100090:1": {
-      "itemFingerprint": "a74935dc1ddce0ba14f3",
-      "checkedAt": "2026-11-26T04:03:34.595Z",
+      "itemFingerprint": "5862f696020dc24e37b3",
+      "checkedAt": "2026-12-09T06:29:00.526Z",
       "sourceVersion": "346E195CAC19861F23D813F20B6CA8D6:20261012:20261209",
       "documents": {
         "detail": {
@@ -100641,7 +100645,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:34.595Z",
+          "checkedAt": "2026-12-09T06:29:00.526Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -100673,8 +100677,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100104:1": {
-      "itemFingerprint": "aaa262f6a9c4a81942d5",
-      "checkedAt": "2026-11-26T04:03:37.692Z",
+      "itemFingerprint": "ba2f06ca659734f60c37",
+      "checkedAt": "2026-12-09T06:29:03.785Z",
       "sourceVersion": "2F0B0BD9AC1986DB0F04F3BEB0028FE2:20261012:20261209",
       "documents": {
         "detail": {
@@ -100733,7 +100737,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:37.692Z",
+          "checkedAt": "2026-12-09T06:29:03.785Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -100752,8 +100756,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100136:1": {
-      "itemFingerprint": "0471a321b55b1a97e1c5",
-      "checkedAt": "2026-11-26T04:03:40.395Z",
+      "itemFingerprint": "829ae071080722271ee2",
+      "checkedAt": "2026-12-09T06:29:07.205Z",
       "sourceVersion": "351663D3AC1986DA1574762855FDD188:20261013:20261209",
       "documents": {
         "detail": {
@@ -100818,7 +100822,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:40.395Z",
+          "checkedAt": "2026-12-09T06:29:07.205Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -103814,8 +103818,8 @@
       "analysisPolicyVersion": 2
     },
     "B000212:20260130000023:1": {
-      "itemFingerprint": "5ca05a12a8055d3cc802",
-      "checkedAt": "2026-11-21T02:58:56.193Z",
+      "itemFingerprint": "889c0810d10f9c6b4203",
+      "checkedAt": "2026-12-09T06:26:46.000Z",
       "sourceVersion": "13A7C1D1AC1906E6623E0CE3F41A9C9C:20261007:20261209",
       "documents": {
         "detail": {
@@ -103874,7 +103878,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-21T02:58:56.193Z",
+          "checkedAt": "2026-12-09T06:26:46.000Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -104860,7 +104864,7 @@
       "apartmentNameFingerprint": "eb0920487101d12d89e0",
       "apartmentName": "허브팰리스",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:47.385Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.759Z"
     },
     "B000410:20260130010253:1": {
       "itemFingerprint": "cfd2fcec51b3d75b1c12",
@@ -144831,8 +144835,8 @@
       "analysisPolicyVersion": 2
     },
     "B000212:20240130139034:1": {
-      "itemFingerprint": "916ec25100e1277f3268",
-      "checkedAt": "2026-11-21T02:58:51.977Z",
+      "itemFingerprint": "d722bf32d1cec2ec768c",
+      "checkedAt": "2026-12-09T06:26:36.784Z",
       "sourceVersion": "AB48CCDEAC19061E0E0821ACA3BD172A:20261104:20261209",
       "documents": {
         "detail": {
@@ -144891,7 +144895,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-21T02:58:51.977Z",
+          "checkedAt": "2026-12-09T06:26:36.784Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -149297,8 +149301,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130022108:1": {
-      "itemFingerprint": "34e28615a44e17513858",
-      "checkedAt": "2026-11-24T05:59:44.370Z",
+      "itemFingerprint": "7d25c70da803f95040d7",
+      "checkedAt": "2026-12-09T06:27:20.524Z",
       "sourceVersion": "AE66ADC7AC1986DA70073C8D9DCF867C:20261106:20261209",
       "documents": {
         "detail": {
@@ -149357,7 +149361,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-24T05:59:44.370Z",
+          "checkedAt": "2026-12-09T06:27:20.524Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152058,8 +152062,8 @@
       "analysisPolicyVersion": 2
     },
     "B000210:20260130100949:1": {
-      "itemFingerprint": "c75ea7ac3961308a6b71",
-      "checkedAt": "2026-11-26T03:57:18.676Z",
+      "itemFingerprint": "bf2743f77bd75cdbb509",
+      "checkedAt": "2026-12-09T06:26:22.516Z",
       "sourceVersion": "D955F3EBAC1906E602489DBC49A6094D:20261124:20261209",
       "documents": {
         "detail": {
@@ -152124,7 +152128,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T03:57:18.676Z",
+          "checkedAt": "2026-12-09T06:26:22.516Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152156,8 +152160,8 @@
       "analysisPolicyVersion": 2
     },
     "B000210:20260130100973:1": {
-      "itemFingerprint": "312f84b5b0ec55e670f0",
-      "checkedAt": "2026-11-26T03:57:22.251Z",
+      "itemFingerprint": "805085cca89bacf9e7db",
+      "checkedAt": "2026-12-09T06:26:27.509Z",
       "sourceVersion": "D95680F6AC19061F34C9CAC089F001D0:20261124:20261209",
       "documents": {
         "detail": {
@@ -152218,7 +152222,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T03:57:22.251Z",
+          "checkedAt": "2026-12-09T06:26:27.509Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152238,11 +152242,11 @@
       "apartmentNameFingerprint": "c13f7f715bdc75e7b242",
       "apartmentName": "벨루스빌",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:15.459Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:43.734Z"
     },
     "B000210:20260130100984:1": {
-      "itemFingerprint": "f36610e664f56738edc5",
-      "checkedAt": "2026-11-26T03:57:25.379Z",
+      "itemFingerprint": "edaf8f75e05809d1f9e3",
+      "checkedAt": "2026-12-09T06:26:31.342Z",
       "sourceVersion": "E858DEA5AC1906DA0AC2418540699CE6:20261124:20261209",
       "documents": {
         "detail": {
@@ -152307,7 +152311,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T03:57:25.379Z",
+          "checkedAt": "2026-12-09T06:26:31.342Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152339,8 +152343,8 @@
       "analysisPolicyVersion": 2
     },
     "B000212:20250130000771:1": {
-      "itemFingerprint": "eca07716faa92e856315",
-      "checkedAt": "2026-11-26T03:57:30.970Z",
+      "itemFingerprint": "5f4d30789b306a0da194",
+      "checkedAt": "2026-12-09T06:26:42.427Z",
       "sourceVersion": "C2B37322AC19061F17A261839FE74315:20261110:20261209",
       "documents": {
         "detail": {
@@ -152401,7 +152405,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T03:57:30.970Z",
+          "checkedAt": "2026-12-09T06:26:42.427Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152420,8 +152424,8 @@
       "analysisPolicyVersion": 2
     },
     "B000212:20260130004930:1": {
-      "itemFingerprint": "c9e79b3b58e628c20760",
-      "checkedAt": "2026-11-26T03:57:54.269Z",
+      "itemFingerprint": "681b146322277f73ab79",
+      "checkedAt": "2026-12-09T06:26:49.281Z",
       "sourceVersion": "C547A37CAC1906E6642EF514305EDA6E:20261111:20261209",
       "documents": {
         "detail": {
@@ -152480,7 +152484,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T03:57:54.269Z",
+          "checkedAt": "2026-12-09T06:26:49.281Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152499,8 +152503,8 @@
       "analysisPolicyVersion": 2
     },
     "B000212:20260130005261:1": {
-      "itemFingerprint": "87ecde149ce1582b63a0",
-      "checkedAt": "2026-11-26T03:58:05.660Z",
+      "itemFingerprint": "faacdb3dea329c4d8006",
+      "checkedAt": "2026-12-09T06:26:53.358Z",
       "sourceVersion": "C2B00284AC19061F17A26183B6AB035D:20261110:20261209",
       "documents": {
         "detail": {
@@ -152561,7 +152565,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T03:58:05.660Z",
+          "checkedAt": "2026-12-09T06:26:53.358Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152740,8 +152744,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130004465:1": {
-      "itemFingerprint": "824715de21c547a75950",
-      "checkedAt": "2026-11-26T04:02:14.417Z",
+      "itemFingerprint": "b8b6f46091a1a1126b37",
+      "checkedAt": "2026-12-09T06:27:10.925Z",
       "sourceVersion": "D3D22CDBAC19861E2A17B2A1A6AFF944:20261113:20261209",
       "documents": {
         "detail": {
@@ -152800,7 +152804,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:14.417Z",
+          "checkedAt": "2026-12-09T06:27:10.925Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152819,8 +152823,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130004762:1": {
-      "itemFingerprint": "0af7f1286a5d8544418a",
-      "checkedAt": "2026-11-26T04:02:18.346Z",
+      "itemFingerprint": "6fbcec82dd5615b259ba",
+      "checkedAt": "2026-12-09T06:27:16.764Z",
       "sourceVersion": "E337BD48AC19861E17F0C13C684888B4:20261116:20261209",
       "documents": {
         "detail": {
@@ -152879,7 +152883,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:18.346Z",
+          "checkedAt": "2026-12-09T06:27:16.764Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152898,8 +152902,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130022728:1": {
-      "itemFingerprint": "ecf961705b816992618b",
-      "checkedAt": "2026-11-26T04:02:22.693Z",
+      "itemFingerprint": "4eea96020438cdf63eee",
+      "checkedAt": "2026-12-09T06:27:41.740Z",
       "sourceVersion": "9A0DB550AC1986DA70073C8DDBE751BA:20261030:20261209",
       "documents": {
         "detail": {
@@ -152964,7 +152968,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:22.693Z",
+          "checkedAt": "2026-12-09T06:27:41.740Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -152996,8 +153000,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130022759:1": {
-      "itemFingerprint": "143f6969c0792d429fa3",
-      "checkedAt": "2026-11-26T04:02:26.816Z",
+      "itemFingerprint": "f7ecdc458bd3194fd536",
+      "checkedAt": "2026-12-09T06:27:45.298Z",
       "sourceVersion": "9A0C2BA6AC1986DB502837C1FB9AD49D:20261030:20261209",
       "documents": {
         "detail": {
@@ -153062,7 +153066,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:26.816Z",
+          "checkedAt": "2026-12-09T06:27:45.298Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -153094,8 +153098,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20250130022788:1": {
-      "itemFingerprint": "864a20302e4dbbf645fb",
-      "checkedAt": "2026-11-26T04:02:29.203Z",
+      "itemFingerprint": "2f819e4de562a4081fcb",
+      "checkedAt": "2026-12-09T06:27:47.945Z",
       "sourceVersion": "A5605F91AC19861E5398D026BD7C9C1D:20261104:20261209",
       "documents": {
         "detail": {
@@ -153154,7 +153158,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:29.203Z",
+          "checkedAt": "2026-12-09T06:27:47.945Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -153174,11 +153178,11 @@
       "apartmentNameFingerprint": "d10c1893fe1a83dacab4",
       "apartmentName": "동아아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:47.385Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.759Z"
     },
     "B000410:20250130022930:1": {
-      "itemFingerprint": "42a3c24b07d952b10603",
-      "checkedAt": "2026-11-26T04:02:32.515Z",
+      "itemFingerprint": "2ba2fd948195b4d6d9f9",
+      "checkedAt": "2026-12-09T06:27:53.109Z",
       "sourceVersion": "D3D18866AC1986DA685B742F404C4DCD:20261113:20261209",
       "documents": {
         "detail": {
@@ -153243,7 +153247,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:32.515Z",
+          "checkedAt": "2026-12-09T06:27:53.109Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -153275,8 +153279,8 @@
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010468:1": {
-      "itemFingerprint": "e9798b94a96b0830808a",
-      "checkedAt": "2026-11-26T04:02:51.758Z",
+      "itemFingerprint": "e5e8aa453d53e735640d",
+      "checkedAt": "2026-12-09T06:28:16.848Z",
       "sourceVersion": "F1609CD0AC19861E17F0C13C5CDA5064:20261119:20261209",
       "documents": {
         "detail": {
@@ -153335,7 +153339,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:02:51.758Z",
+          "checkedAt": "2026-12-09T06:28:16.848Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -153436,11 +153440,11 @@
       "apartmentNameFingerprint": "aa7458a9996a3e2854a3",
       "apartmentName": "삼정송림아파트 라동",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:42:47.385Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:48.759Z"
     },
     "B000414:20250130002416:1": {
-      "itemFingerprint": "e61c2bd0b5195b56b4bc",
-      "checkedAt": "2026-11-26T04:03:01.645Z",
+      "itemFingerprint": "24c4e4c249b2ca5da9ca",
+      "checkedAt": "2026-12-09T06:28:25.444Z",
       "sourceVersion": "67F55B36AC19861E1FEBC2D224BFB747:20261023:20261209",
       "documents": {
         "detail": {
@@ -153505,7 +153509,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:01.645Z",
+          "checkedAt": "2026-12-09T06:28:25.444Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -153618,8 +153622,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20250130102357:1": {
-      "itemFingerprint": "8e69fcc031d2afe28bfa",
-      "checkedAt": "2026-11-26T04:03:22.374Z",
+      "itemFingerprint": "658cecaa21eade5b90f8",
+      "checkedAt": "2026-12-09T06:28:48.422Z",
       "sourceVersion": "E3769D56AC1986DA2E67DF17D1730160:20261116:20261209",
       "documents": {
         "detail": {
@@ -153678,7 +153682,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:22.374Z",
+          "checkedAt": "2026-12-09T06:28:48.422Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -153697,8 +153701,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100171:1": {
-      "itemFingerprint": "da84f4c33b8ef08ced40",
-      "checkedAt": "2026-11-26T04:03:42.760Z",
+      "itemFingerprint": "ca395051e2ae973418b7",
+      "checkedAt": "2026-12-09T06:29:12.756Z",
       "sourceVersion": "E39507DFAC19861E17F0C13CF6F1B904:20261116:20261209",
       "documents": {
         "detail": {
@@ -153757,7 +153761,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:42.760Z",
+          "checkedAt": "2026-12-09T06:29:12.756Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -153776,8 +153780,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100412:1": {
-      "itemFingerprint": "2cfc937dafc620646429",
-      "checkedAt": "2026-11-26T04:03:47.667Z",
+      "itemFingerprint": "e9d881763f26592f0f29",
+      "checkedAt": "2026-12-09T06:29:21.884Z",
       "sourceVersion": "06DD41F7AC19861E466DA7005E355363:20261102:20261209",
       "documents": {
         "detail": {
@@ -153838,7 +153842,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:47.667Z",
+          "checkedAt": "2026-12-09T06:29:21.884Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -153857,8 +153861,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100510:1": {
-      "itemFingerprint": "aaf5d67692d25d8af48a",
-      "checkedAt": "2026-11-26T04:03:50.902Z",
+      "itemFingerprint": "3d4a24214ffbfb4bc361",
+      "checkedAt": "2026-12-09T06:29:24.972Z",
       "sourceVersion": "CFCA6F9DAC1986DA685B742FBAF43F2A:20261112:20261209",
       "documents": {
         "detail": {
@@ -153917,7 +153921,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:50.902Z",
+          "checkedAt": "2026-12-09T06:29:24.972Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -154034,8 +154038,8 @@
       "analysisPolicyVersion": 2
     },
     "B000414:20260130100620:1": {
-      "itemFingerprint": "65c63eb55d0f7a3dc9b9",
-      "checkedAt": "2026-11-26T04:03:57.170Z",
+      "itemFingerprint": "eb659112ef862f0108b4",
+      "checkedAt": "2026-12-09T06:29:28.272Z",
       "sourceVersion": "75F71B25AC1986DA6B5C0F5439030C3A:20261026:20261209",
       "documents": {
         "detail": {
@@ -154094,7 +154098,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-11-26T04:03:57.170Z",
+          "checkedAt": "2026-12-09T06:29:28.272Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -408726,7 +408730,7 @@
       "apartmentNameFingerprint": "7543cdb4484ce279f513",
       "apartmentName": "청구드림아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:15.459Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:43.734Z"
     },
     "B000210:20260130100843:1": {
       "itemFingerprint": "020dec6f292c13fdb843",
@@ -409502,7 +409506,7 @@
       "apartmentNameFingerprint": "2f09ec09ad0c98acd362",
       "apartmentName": "충정아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:23.659Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:43.735Z"
     },
     "B000215:20260130050353:1": {
       "itemFingerprint": "380752abecd5969a34e7",
@@ -411471,7 +411475,7 @@
       "apartmentNameFingerprint": "83fcca5fc46e171742e5",
       "apartmentName": "진주아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-08T07:41:15.460Z"
+      "apartmentNameCheckedAt": "2026-12-09T06:29:43.734Z"
     },
     "B000212:20260130005335:1": {
       "itemFingerprint": "d0b36ca61e0980044a2b",
@@ -415530,126 +415534,6 @@
       },
       "analysisPolicyVersion": 2
     },
-    "B000210:20250130003921:1": {
-      "itemFingerprint": "fac1b1fa16721df218ab",
-      "checkedAt": "2026-12-08T07:32:12.580Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000210:20250130104011:1": {
-      "itemFingerprint": "dbc3f56ee668e14dd6c3",
-      "checkedAt": "2026-12-08T07:32:20.256Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
     "B000210:20260130100000:1": {
       "itemFingerprint": "3168d8db69b6a2465117",
       "checkedAt": "2026-12-08T07:32:21.836Z",
@@ -415745,66 +415629,6 @@
             }
           ]
         }
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000210:20260130100146:1": {
-      "itemFingerprint": "bc3dc6e08dfe6865065c",
-      "checkedAt": "2026-12-08T07:32:27.547Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
       },
       "analysisPolicyVersion": 2
     },
@@ -416260,546 +416084,6 @@
       },
       "analysisPolicyVersion": 2
     },
-    "B000412:20250130005865:1": {
-      "itemFingerprint": "8f0aa1a224357cb2eae2",
-      "checkedAt": "2026-12-08T07:39:21.307Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000412:20250130006156:1": {
-      "itemFingerprint": "67596beb56b47300e5bd",
-      "checkedAt": "2026-12-08T07:39:27.490Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000412:20260130000058:1": {
-      "itemFingerprint": "4516aac998eb68668ef4",
-      "checkedAt": "2026-12-08T07:39:39.032Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000412:20260130005279:1": {
-      "itemFingerprint": "dce0a16f8b38cdfbd2a7",
-      "checkedAt": "2026-12-08T07:39:56.633Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000412:20260130005300:1": {
-      "itemFingerprint": "4053bcad386d8639f368",
-      "checkedAt": "2026-12-08T07:39:57.963Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000412:20260130005303:1": {
-      "itemFingerprint": "515ca9a257305996e3e0",
-      "checkedAt": "2026-12-08T07:39:59.580Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000412:20260130005343:1": {
-      "itemFingerprint": "f194d4b7a4875a477184",
-      "checkedAt": "2026-12-08T07:40:00.929Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000412:20260130005365:1": {
-      "itemFingerprint": "82693c3a3bb61e65feb9",
-      "checkedAt": "2026-12-08T07:40:02.279Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000412:20260130005407:1": {
-      "itemFingerprint": "2d527dc9ef6314083bf0",
-      "checkedAt": "2026-12-08T07:40:03.633Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
     "B000414:20250130004221:1": {
       "itemFingerprint": "9c6a85f0731954992668",
       "checkedAt": "2026-12-08T07:40:31.109Z",
@@ -416993,6 +416277,726 @@
             }
           ]
         }
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000210:20250130003921:1": {
+      "itemFingerprint": "fac1b1fa16721df218ab",
+      "checkedAt": "2026-12-09T06:26:56.963Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000210:20250130104011:1": {
+      "itemFingerprint": "dbc3f56ee668e14dd6c3",
+      "checkedAt": "2026-12-09T06:26:58.272Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000210:20260130100146:1": {
+      "itemFingerprint": "bc3dc6e08dfe6865065c",
+      "checkedAt": "2026-12-09T06:27:00.135Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000412:20250130005865:1": {
+      "itemFingerprint": "8f0aa1a224357cb2eae2",
+      "checkedAt": "2026-12-09T06:29:31.612Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000412:20250130006156:1": {
+      "itemFingerprint": "67596beb56b47300e5bd",
+      "checkedAt": "2026-12-09T06:29:32.934Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000412:20260130000058:1": {
+      "itemFingerprint": "4516aac998eb68668ef4",
+      "checkedAt": "2026-12-09T06:29:34.226Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000412:20260130005279:1": {
+      "itemFingerprint": "dce0a16f8b38cdfbd2a7",
+      "checkedAt": "2026-12-09T06:29:35.529Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000412:20260130005300:1": {
+      "itemFingerprint": "4053bcad386d8639f368",
+      "checkedAt": "2026-12-09T06:29:37.092Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000412:20260130005303:1": {
+      "itemFingerprint": "515ca9a257305996e3e0",
+      "checkedAt": "2026-12-09T06:29:38.388Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000412:20260130005343:1": {
+      "itemFingerprint": "f194d4b7a4875a477184",
+      "checkedAt": "2026-12-09T06:29:39.685Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000412:20260130005365:1": {
+      "itemFingerprint": "82693c3a3bb61e65feb9",
+      "checkedAt": "2026-12-09T06:29:40.993Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000412:20260130005407:1": {
+      "itemFingerprint": "2d527dc9ef6314083bf0",
+      "checkedAt": "2026-12-09T06:29:42.432Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
       },
       "analysisPolicyVersion": 2
     }
