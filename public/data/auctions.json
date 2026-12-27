@@ -1,75 +1,75 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "collectedAt": "2026-12-26T02:01:22.647Z",
+    "collectedAt": "2026-12-27T01:10:27.169Z",
     "source": {
       "name": "대한민국 법원경매정보",
       "url": "https://www.courtauction.go.kr/pgj/index.on"
     },
     "status": "NORMAL",
-    "total": 399,
-    "seoul": 210,
+    "total": 407,
+    "seoul": 218,
     "busan": 189,
     "sourceWindow": {
-      "from": "2026-12-26",
-      "to": "2027-03-26"
+      "from": "2026-12-27",
+      "to": "2027-03-27"
     },
     "sourceSegments": [
       {
-        "from": "2026-12-26",
-        "to": "2027-01-08"
+        "from": "2026-12-27",
+        "to": "2027-01-09"
       },
       {
-        "from": "2027-01-09",
-        "to": "2027-01-22"
+        "from": "2027-01-10",
+        "to": "2027-01-23"
       },
       {
-        "from": "2027-01-23",
-        "to": "2027-02-05"
+        "from": "2027-01-24",
+        "to": "2027-02-06"
       },
       {
-        "from": "2027-02-06",
-        "to": "2027-02-19"
+        "from": "2027-02-07",
+        "to": "2027-02-20"
       },
       {
-        "from": "2027-02-20",
-        "to": "2027-03-05"
+        "from": "2027-02-21",
+        "to": "2027-03-06"
       },
       {
-        "from": "2027-03-06",
-        "to": "2027-03-19"
+        "from": "2027-03-07",
+        "to": "2027-03-20"
       },
       {
-        "from": "2027-03-20",
-        "to": "2027-03-26"
+        "from": "2027-03-21",
+        "to": "2027-03-27"
       }
     ],
     "collectionPolicyVersion": 2,
     "geocoding": {
       "runnerOnly": true,
       "enabled": true,
-      "located": 398,
-      "requested": 0,
+      "located": 406,
+      "requested": 6,
       "failed": 0
     },
     "documentAnalysis": {
-      "fetched": 94,
+      "fetched": 102,
       "reused": 299,
-      "failed": 100,
-      "detailSuccess": 1870,
-      "statusReportSuccess": 1869,
-      "available": 49,
-      "partial": 256,
-      "unavailable": 94
+      "failed": 105,
+      "detailSuccess": 1871,
+      "statusReportSuccess": 1870,
+      "available": 50,
+      "partial": 258,
+      "unavailable": 99
     },
     "apartmentNames": {
-      "initialGeneric": 14,
-      "fetched": 0,
+      "initialGeneric": 15,
+      "fetched": 1,
       "reused": 14,
       "failed": 0,
       "naverRecovered": 0,
       "recovered": 7,
-      "unresolved": 7
+      "unresolved": 8
     },
     "bootstrap": false,
     "backfill": false,
@@ -100,7 +100,7 @@
       "failedCount": 2,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-08T07:24:44.476Z",
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -269,7 +269,7 @@
       "failedCount": 1,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -408,7 +408,7 @@
       "failedCount": 0,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-12-08T07:24:44.476Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -542,7 +542,7 @@
       "failedCount": 2,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-08T07:24:44.476Z",
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -730,7 +730,7 @@
       "failedCount": 1,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-08T07:24:44.476Z",
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -875,7 +875,7 @@
       "failedCount": 1,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-08T07:24:44.476Z",
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -1039,7 +1039,7 @@
       "failedCount": 1,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-08T07:24:44.476Z",
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -1203,7 +1203,7 @@
       "failedCount": 1,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-08T07:24:44.476Z",
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -1350,7 +1350,7 @@
       "failedCount": 0,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-12-08T07:24:44.476Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -1465,7 +1465,7 @@
       "failedCount": 0,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-12-08T07:24:44.476Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -1599,7 +1599,7 @@
       "failedCount": 0,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-12-08T07:24:44.476Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -1714,7 +1714,7 @@
       "failedCount": 0,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-12-08T07:24:44.476Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -1829,7 +1829,7 @@
       "failedCount": 0,
       "auctionDate": "2026-12-28",
       "firstSeenAt": "2026-12-08T07:24:44.476Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-08T07:24:44.476Z",
       "history": [
@@ -1944,7 +1944,7 @@
       "failedCount": 17,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-09-22T23:59:04.843Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -2150,7 +2150,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-09-22T23:59:04.843Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-10-31T01:25:06.571Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -2315,7 +2315,7 @@
       "failedCount": 4,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -2521,7 +2521,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -2704,7 +2704,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -2885,7 +2885,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -3030,7 +3030,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -3194,7 +3194,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -3383,7 +3383,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -3547,7 +3547,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -3729,7 +3729,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -3874,7 +3874,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -4021,7 +4021,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -4155,7 +4155,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -4270,7 +4270,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -4434,7 +4434,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -4579,7 +4579,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -4694,7 +4694,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -4839,7 +4839,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -4954,7 +4954,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -5135,7 +5135,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -5280,7 +5280,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -5414,7 +5414,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -5559,7 +5559,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-10-29T01:31:40.992Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -5723,7 +5723,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -5857,7 +5857,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-04",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -5991,7 +5991,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -6191,7 +6191,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -6306,7 +6306,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -6489,7 +6489,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-04T01:53:01.697Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -6634,7 +6634,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-04T01:53:01.697Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -6798,7 +6798,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-04T01:53:01.697Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -6943,7 +6943,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -7431,7 +7431,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -7919,7 +7919,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -8407,7 +8407,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -8895,7 +8895,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -9383,7 +9383,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -9871,7 +9871,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -10359,7 +10359,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -10847,7 +10847,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -11335,7 +11335,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -11823,7 +11823,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -12311,7 +12311,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -12799,7 +12799,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -13287,7 +13287,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -13775,7 +13775,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -14263,7 +14263,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -14751,7 +14751,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -15239,7 +15239,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -15727,7 +15727,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -16215,7 +16215,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -16703,7 +16703,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -17191,7 +17191,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -17661,7 +17661,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -18149,7 +18149,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -18637,7 +18637,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -19125,7 +19125,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -19613,7 +19613,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -19819,7 +19819,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -20025,7 +20025,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -20231,7 +20231,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -20437,7 +20437,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -20643,7 +20643,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -20849,7 +20849,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -21055,7 +21055,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -21261,7 +21261,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -21467,7 +21467,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -21673,7 +21673,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -21879,7 +21879,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -22085,7 +22085,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -22285,7 +22285,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -22485,7 +22485,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -22685,7 +22685,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -22885,7 +22885,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -23085,7 +23085,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -23230,7 +23230,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -23394,7 +23394,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -23558,7 +23558,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -23703,7 +23703,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -23867,7 +23867,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-05T01:59:01.423Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -24031,7 +24031,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -24165,7 +24165,7 @@
       "failedCount": 4,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -24378,7 +24378,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -24585,7 +24585,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -24719,7 +24719,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -24836,7 +24836,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -24951,7 +24951,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -25066,7 +25066,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-31T01:25:06.571Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -25242,7 +25242,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-31T01:25:06.571Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -25406,7 +25406,7 @@
       "failedCount": 5,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -25617,7 +25617,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-31T01:25:06.571Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -25781,7 +25781,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -25896,7 +25896,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -26011,7 +26011,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-09-02T05:39:07.174Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -26228,7 +26228,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-07T01:12:31.790Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -26409,7 +26409,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-09T01:44:18.228Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -26573,7 +26573,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-11T01:41:35.615Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -26749,7 +26749,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-10-07T01:12:31.790Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -26930,7 +26930,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-11T01:41:35.615Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -27094,7 +27094,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-11T01:41:35.615Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -27258,7 +27258,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-11T01:41:35.615Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -27422,7 +27422,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-11-11T01:41:35.615Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -27569,7 +27569,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -27684,7 +27684,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -27799,7 +27799,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -27914,7 +27914,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -28029,7 +28029,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -28144,7 +28144,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -28259,7 +28259,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-05",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -28374,7 +28374,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-06",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -28508,7 +28508,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-06",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -28677,7 +28677,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-06",
       "firstSeenAt": "2026-10-28T00:58:04.575Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -28824,7 +28824,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-06",
       "firstSeenAt": "2026-10-28T00:58:04.575Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -28969,7 +28969,7 @@
       "failedCount": 4,
       "auctionDate": "2027-01-06",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -29180,7 +29180,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-06",
       "firstSeenAt": "2026-11-04T01:53:01.697Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -29325,7 +29325,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-06",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -29459,7 +29459,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-11-12T02:40:46.885Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -29610,7 +29610,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -30008,7 +30008,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -30406,7 +30406,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -30804,7 +30804,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -31202,7 +31202,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -31600,7 +31600,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -31998,7 +31998,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -32396,7 +32396,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -32794,7 +32794,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -33192,7 +33192,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -33590,7 +33590,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -33988,7 +33988,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -34386,7 +34386,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -34784,7 +34784,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-11-12T02:40:46.885Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -34984,7 +34984,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-07",
       "firstSeenAt": "2026-10-02T01:16:51.931Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -35165,7 +35165,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -35299,7 +35299,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -35475,7 +35475,7 @@
       "failedCount": 7,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -35686,7 +35686,7 @@
       "failedCount": 6,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -35897,7 +35897,7 @@
       "failedCount": 6,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -36108,7 +36108,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -36313,7 +36313,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -36520,7 +36520,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-01T01:03:23.952Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -36708,7 +36708,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-04T01:53:01.697Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -36855,7 +36855,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -36951,7 +36951,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -37047,7 +37047,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -37143,7 +37143,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -37239,7 +37239,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-21T00:22:38.692Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -37422,7 +37422,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -37586,7 +37586,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-09-22T00:35:14.129Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -37761,7 +37761,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -37906,7 +37906,7 @@
       "failedCount": 5,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -38159,7 +38159,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -38304,7 +38304,7 @@
       "failedCount": 4,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -38553,7 +38553,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -38698,7 +38698,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -38843,7 +38843,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-21T00:22:38.692Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -39026,7 +39026,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -39173,7 +39173,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-21T00:22:38.692Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -39373,7 +39373,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-21T00:22:38.692Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -39556,7 +39556,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-21T00:22:38.692Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -39737,7 +39737,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-21T00:22:38.692Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -39937,7 +39937,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-21T00:22:38.692Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -40120,7 +40120,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -40267,7 +40267,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -40363,7 +40363,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -40508,7 +40508,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -40653,7 +40653,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -40798,7 +40798,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -40945,7 +40945,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -41109,7 +41109,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -41254,7 +41254,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -41399,7 +41399,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -41544,7 +41544,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -41691,7 +41691,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -41838,7 +41838,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -41983,7 +41983,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -42128,7 +42128,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -42273,7 +42273,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -42420,7 +42420,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -42567,7 +42567,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -42714,7 +42714,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -42859,7 +42859,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -42955,7 +42955,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43051,7 +43051,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43147,7 +43147,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43243,7 +43243,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43339,7 +43339,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43435,7 +43435,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43531,7 +43531,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43627,7 +43627,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43723,7 +43723,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43819,7 +43819,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -43915,7 +43915,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44011,7 +44011,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44107,7 +44107,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44203,7 +44203,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44299,7 +44299,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44395,7 +44395,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44491,7 +44491,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44587,7 +44587,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44683,7 +44683,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44779,7 +44779,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44875,7 +44875,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -44971,7 +44971,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -45067,7 +45067,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -45163,7 +45163,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -45278,7 +45278,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -45393,7 +45393,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T05:39:07.174Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -45586,7 +45586,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -45906,7 +45906,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -46226,7 +46226,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -46546,7 +46546,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -46866,7 +46866,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T05:39:07.174Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -47031,7 +47031,7 @@
       "failedCount": 4,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-09-02T05:39:07.174Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -47249,7 +47249,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -47345,7 +47345,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -47441,7 +47441,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-11-18T03:18:10.678Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -47586,7 +47586,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -47682,7 +47682,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -47778,7 +47778,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-11",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -47874,7 +47874,7 @@
       "failedCount": 9,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-10-31T01:25:06.571Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -48063,7 +48063,7 @@
       "failedCount": 10,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -48274,7 +48274,7 @@
       "failedCount": 6,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-02T04:52:43.313Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-09-28T00:17:25.432Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -48445,7 +48445,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -48541,7 +48541,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-27T01:06:42.560Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -48688,7 +48688,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-27T01:06:42.560Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -48835,7 +48835,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-27T01:06:42.560Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -48982,7 +48982,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-27T01:06:42.560Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -49158,7 +49158,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-13T02:22:22.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -49305,7 +49305,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -49529,7 +49529,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -49753,7 +49753,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -49977,7 +49977,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -50142,7 +50142,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-13T02:22:22.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -50287,7 +50287,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-08T01:32:59.187Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -50470,7 +50470,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-08T01:32:59.187Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -50653,7 +50653,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-08T01:32:59.187Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -50853,7 +50853,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-14T01:57:51.762Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -50982,7 +50982,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -51078,7 +51078,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -51174,7 +51174,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -51270,7 +51270,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -51366,7 +51366,7 @@
       "failedCount": 15,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-11-20T02:49:39.805Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -51572,7 +51572,7 @@
       "failedCount": 4,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -51766,7 +51766,7 @@
       "failedCount": 4,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -51960,7 +51960,7 @@
       "failedCount": 10,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -52161,7 +52161,7 @@
       "failedCount": 5,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -52372,7 +52372,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -52518,7 +52518,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -52664,7 +52664,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -52760,7 +52760,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -52905,7 +52905,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -53069,7 +53069,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -53216,7 +53216,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-17T04:19:01.645Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -53361,7 +53361,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -53544,7 +53544,7 @@
       "failedCount": 9,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -53755,7 +53755,7 @@
       "failedCount": 8,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -53913,7 +53913,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -54113,7 +54113,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-18T03:18:10.678Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -54258,7 +54258,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -54385,7 +54385,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -54609,7 +54609,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -54814,7 +54814,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-18T03:18:10.678Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -54978,7 +54978,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-18T03:18:10.678Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -55123,7 +55123,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-18T03:18:10.678Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -55287,7 +55287,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-18T03:18:10.678Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -55451,7 +55451,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-18T03:18:10.678Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -55596,7 +55596,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -55692,7 +55692,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -55788,7 +55788,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -55884,7 +55884,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -55980,7 +55980,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -56076,7 +56076,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -56172,7 +56172,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -56268,7 +56268,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -56383,7 +56383,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -56498,7 +56498,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -56632,7 +56632,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -56837,7 +56837,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -56933,7 +56933,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-20T02:49:39.805Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -57097,7 +57097,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -57266,7 +57266,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-16T00:04:48.606Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -57466,7 +57466,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-16T00:04:48.606Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -57647,7 +57647,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-16T00:04:48.606Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -57792,7 +57792,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-16T00:04:48.606Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -57973,7 +57973,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-10-16T00:04:48.606Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -58100,7 +58100,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-20T02:49:39.805Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -58245,7 +58245,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-20T02:49:39.805Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -58409,7 +58409,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-20T02:49:39.805Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -58573,7 +58573,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-20T02:49:39.805Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -58718,7 +58718,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -58814,7 +58814,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-11-20T02:49:39.805Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -58959,7 +58959,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -59055,7 +59055,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -59151,7 +59151,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -59247,7 +59247,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -59343,7 +59343,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -59439,7 +59439,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-12",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -59535,7 +59535,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-09-02T05:39:07.174Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -59759,7 +59759,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-11-13T02:22:22.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -59911,7 +59911,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-11-13T02:22:22.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -60044,7 +60044,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-11-13T02:22:22.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -60177,7 +60177,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -60273,7 +60273,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-10-08T01:32:59.187Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -60442,7 +60442,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -60538,7 +60538,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-10-08T01:32:59.187Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -60726,7 +60726,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-11-13T02:22:22.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -60859,7 +60859,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-11-13T02:22:22.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -61011,7 +61011,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -61107,7 +61107,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-24T02:14:06.546Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -61203,7 +61203,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -61349,7 +61349,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-11-11T01:41:35.615Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -61494,7 +61494,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-10-04T00:20:59.660Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -61688,7 +61688,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-11-11T01:41:35.615Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-22T03:00:00.722Z",
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -61852,7 +61852,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -61948,7 +61948,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -62044,7 +62044,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -62140,7 +62140,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -62236,7 +62236,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-22T03:00:00.722Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-22T03:00:00.722Z",
       "history": [
@@ -62332,7 +62332,7 @@
       "failedCount": 13,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -62497,7 +62497,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -62593,7 +62593,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -62689,7 +62689,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -62785,7 +62785,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -62881,7 +62881,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -62977,7 +62977,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -63073,7 +63073,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-10-16T00:04:48.606Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -63254,7 +63254,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-10-16T00:04:48.606Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -63381,7 +63381,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-10-16T00:04:48.606Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -63581,7 +63581,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-10-16T00:04:48.606Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -63762,7 +63762,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-11-20T02:49:39.805Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -63907,7 +63907,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -64003,7 +64003,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-13",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -64099,7 +64099,7 @@
       "failedCount": 6,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -64330,7 +64330,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -64517,7 +64517,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -64759,7 +64759,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -64965,7 +64965,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -65061,7 +65061,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-11-13T02:22:22.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -65208,7 +65208,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -65304,7 +65304,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-10-15T00:16:59.745Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -65491,7 +65491,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-23T01:56:49.917Z",
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -65733,7 +65733,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-23T01:56:49.917Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-23T01:56:49.917Z",
       "history": [
@@ -65829,7 +65829,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-11-03T03:17:42.825Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -65974,7 +65974,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-11-03T03:17:42.825Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -66121,7 +66121,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-10-02T01:16:51.931Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -66321,7 +66321,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -66417,7 +66417,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-10-02T01:16:51.931Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -66600,7 +66600,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-11-03T03:17:42.825Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -66745,7 +66745,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -66841,7 +66841,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -66937,7 +66937,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67033,7 +67033,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67129,7 +67129,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67225,7 +67225,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67321,7 +67321,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67417,7 +67417,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67513,7 +67513,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67609,7 +67609,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67705,7 +67705,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67801,7 +67801,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67897,7 +67897,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -67993,7 +67993,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -68089,7 +68089,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -68185,7 +68185,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -68281,7 +68281,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -68377,7 +68377,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-12-25T02:09:34.151Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -68473,7 +68473,7 @@
       "failedCount": 4,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -68715,7 +68715,7 @@
       "failedCount": 4,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -68940,7 +68940,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -69116,7 +69116,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-11-24T05:43:48.579Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -69261,7 +69261,7 @@
       "failedCount": 6,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -69484,7 +69484,7 @@
       "failedCount": 6,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -69707,7 +69707,7 @@
       "failedCount": 6,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -69930,7 +69930,7 @@
       "failedCount": 6,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -70153,7 +70153,7 @@
       "failedCount": 0,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-10-21T00:22:38.692Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": null,
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -70280,7 +70280,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -70516,7 +70516,7 @@
       "failedCount": 3,
       "auctionDate": "2027-01-14",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -70752,7 +70752,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-19",
       "firstSeenAt": "2026-11-12T02:40:46.885Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -70897,7 +70897,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-19",
       "firstSeenAt": "2026-11-12T02:40:46.885Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -71042,7 +71042,7 @@
       "failedCount": 6,
       "auctionDate": "2027-01-19",
       "firstSeenAt": "2026-09-22T00:35:14.129Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-24T02:14:06.546Z",
       "statusUpdatedAt": "2026-12-24T02:14:06.546Z",
       "history": [
@@ -71267,7 +71267,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-20",
       "firstSeenAt": "2026-10-17T00:08:59.610Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -71467,7 +71467,7 @@
       "failedCount": 2,
       "auctionDate": "2027-01-20",
       "firstSeenAt": "2026-10-17T00:08:59.610Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -71667,7 +71667,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-20",
       "firstSeenAt": "2026-11-19T02:55:32.060Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -71831,7 +71831,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-20",
       "firstSeenAt": "2026-11-19T02:55:32.060Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -71978,7 +71978,7 @@
       "failedCount": 1,
       "auctionDate": "2027-01-20",
       "firstSeenAt": "2026-11-19T02:55:32.060Z",
-      "lastSeenAt": "2026-12-26T02:01:22.647Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
       "failedAt": "2026-12-25T02:09:34.151Z",
       "statusUpdatedAt": "2026-12-25T02:09:34.151Z",
       "history": [
@@ -72117,6 +72117,926 @@
           }
         ]
       }
+    },
+    {
+      "id": "B000212:20250130011570:1",
+      "city": "서울",
+      "district": "양천구",
+      "apartmentName": "목동신시가지아파트",
+      "address": "서울특별시 양천구 목동 911 목동신시가지아파트 제611동 제2층 제206호",
+      "caseNumber": "2025타경11570",
+      "court": "서울남부지방법원",
+      "courtOfficeCode": "B000212",
+      "itemNumber": "1",
+      "propertyType": "아파트",
+      "classificationStatus": "VERIFIED_COURT_CODE",
+      "latitude": 37.5346444,
+      "longitude": 126.8848194,
+      "geocodeStatus": "CACHED",
+      "buildingUnit": "제611동 제2층 제206호",
+      "exclusiveAreaM2": 47.94,
+      "floor": 2,
+      "totalFloors": null,
+      "appraisalPrice": 2170000000,
+      "minimumPrice": 1736000000,
+      "failedCount": 2,
+      "auctionDate": "2027-01-20",
+      "firstSeenAt": "2026-10-08T01:32:59.187Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
+      "failedAt": "2026-12-27T01:10:27.169Z",
+      "statusUpdatedAt": "2026-12-27T01:10:27.169Z",
+      "history": [
+        {
+          "date": "2026-10-08T01:32:59.187Z",
+          "type": "FIRST_SEEN",
+          "previousValue": null,
+          "newValue": "처음 수집"
+        },
+        {
+          "date": "2026-10-27T01:06:42.560Z",
+          "type": "STATUS_CHANGED",
+          "previousValue": "UPCOMING",
+          "newValue": "ACTIVE"
+        },
+        {
+          "date": "2026-10-28T00:58:04.575Z",
+          "type": "REMOVED",
+          "previousValue": "ACTIVE",
+          "newValue": "REMOVED"
+        },
+        {
+          "date": "2026-11-01T00:40:48.778Z",
+          "type": "FAILED",
+          "previousValue": 0,
+          "newValue": 1
+        },
+        {
+          "date": "2026-11-01T00:40:48.778Z",
+          "type": "AUCTION_DATE_CHANGED",
+          "previousValue": "2026-10-27",
+          "newValue": "2026-11-25"
+        },
+        {
+          "date": "2026-11-01T00:40:48.778Z",
+          "type": "STATUS_CHANGED",
+          "previousValue": "ACTIVE",
+          "newValue": "UPCOMING"
+        },
+        {
+          "date": "2026-11-26T03:56:17.852Z",
+          "type": "REMOVED",
+          "previousValue": "UPCOMING",
+          "newValue": "REMOVED"
+        },
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "FAILED",
+          "previousValue": 1,
+          "newValue": 2
+        },
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "AUCTION_DATE_CHANGED",
+          "previousValue": "2026-11-25",
+          "newValue": "2027-01-20"
+        },
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "MINIMUM_PRICE_CHANGED",
+          "previousValue": 2170000000,
+          "newValue": 1736000000
+        }
+      ],
+      "normalizedStatus": "UPCOMING",
+      "sourceStatus": {
+        "progressCode": "0002100001",
+        "itemStatusCode": "01",
+        "progressing": "Y"
+      },
+      "status": "failed",
+      "recentDealPrice": null,
+      "recentDealDate": null,
+      "rightsAnalysis": {
+        "status": "reviewed",
+        "riskLevel": "unknown",
+        "benchmarkRight": "최선순위 설정일자 참고정보",
+        "benchmarkRightDate": "2017-03-14",
+        "seniorTenant": null,
+        "juniorTenant": null,
+        "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
+        "assumedAmount": null,
+        "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
+        "reasons": [
+          "최선순위 설정일자 2017-03-14 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+          "특별매각조건 또는 물건 비고 기재 있음"
+        ],
+        "confidence": "LOW",
+        "assumedAmountLabel": "자동 산정 불가"
+      },
+      "occupancyAnalysis": {
+        "occupant": "점유관계 불명",
+        "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
+        "evictionRisk": "unknown",
+        "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
+        "reasons": [
+          "현황조사 임차인 명세에 별도 기재 없음"
+        ],
+        "confidence": "LOW"
+      },
+      "additionalCosts": {
+        "managementFeeStatus": "unknown",
+        "managementFeeAmount": null,
+        "notes": "체납관리비 등 추가 비용은 관리사무소 등에 확인해야 합니다."
+      },
+      "documents": {
+        "saleSpecificationUrl": null,
+        "statusReportUrl": null,
+        "appraisalReportUrl": null,
+        "courtUrl": null
+      },
+      "documentsAvailability": "SESSION_ONLY",
+      "isBootstrapItem": false,
+      "isSample": false,
+      "source": {
+        "name": "대한민국 법원경매정보",
+        "url": "https://www.courtauction.go.kr/pgj/index.on"
+      },
+      "analysisStatus": "PARTIAL",
+      "analysisConfidence": "LOW",
+      "analysisReasons": [
+        "최선순위 설정일자 2017-03-14 확인",
+        "현황조사 임차인 명세에 별도 기재 없음",
+        "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+        "특별매각조건 또는 물건 비고 기재 있음"
+      ],
+      "assumedAmountLabel": "자동 산정 불가",
+      "auctionAnalysisSource": {
+        "checkedAt": "2026-12-27T01:11:12.195Z",
+        "sources": {
+          "detail": "AVAILABLE",
+          "statusReport": "AVAILABLE",
+          "saleSpecification": "UNAVAILABLE",
+          "appraisalReport": "AVAILABLE"
+        },
+        "benchmarkReference": "2017.03.14. 근저당",
+        "benchmarkDate": "2017-03-14",
+        "nonExtinguishedRights": null,
+        "specialSaleConditions": "본건 매각물건 관련 별지 양천구(2026.07.01.자) 및 조합(2026.08.03.자) 사실조회 회신서 참조하고, 자세한 사항은 양천구 및 조합에게 문의요.",
+        "occupancySummary": "점유관계 불명",
+        "investigationStatus": "확인 필요",
+        "tenants": []
+      }
+    },
+    {
+      "id": "B000212:20250130012352:1",
+      "city": "서울",
+      "district": "양천구",
+      "apartmentName": "신월시영아파트",
+      "address": "서울특별시 양천구 신월동 987-1 신월시영아파트 제10동 제2층 제202호",
+      "caseNumber": "2025타경12352",
+      "court": "서울남부지방법원",
+      "courtOfficeCode": "B000212",
+      "itemNumber": "1",
+      "propertyType": "아파트",
+      "classificationStatus": "VERIFIED_COURT_CODE",
+      "latitude": 37.517934,
+      "longitude": 126.8361166,
+      "geocodeStatus": "OK",
+      "buildingUnit": "제10동 제2층 제202호",
+      "exclusiveAreaM2": 50.67,
+      "floor": 2,
+      "totalFloors": null,
+      "appraisalPrice": 600000000,
+      "minimumPrice": 480000000,
+      "failedCount": 1,
+      "auctionDate": "2027-01-20",
+      "firstSeenAt": "2026-12-27T01:10:27.169Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
+      "failedAt": null,
+      "statusUpdatedAt": "2026-12-27T01:10:27.169Z",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "FIRST_SEEN",
+          "previousValue": null,
+          "newValue": "처음 수집"
+        }
+      ],
+      "normalizedStatus": "UPCOMING",
+      "sourceStatus": {
+        "progressCode": "0002100001",
+        "itemStatusCode": "01",
+        "progressing": "Y"
+      },
+      "status": "failed",
+      "recentDealPrice": null,
+      "recentDealDate": null,
+      "rightsAnalysis": {
+        "status": "reviewed",
+        "riskLevel": "high",
+        "benchmarkRight": "최선순위 설정일자 참고정보",
+        "benchmarkRightDate": "2025-02-21",
+        "seniorTenant": "최선순위 설정일자 이전 전입 기재 — 대항력/인수 가능성 추가 확인 필요",
+        "juniorTenant": null,
+        "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
+        "assumedAmount": null,
+        "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
+        "reasons": [
+          "최선순위 설정일자 2025-02-21 확인",
+          "현황조사 임차인·점유관계인 1명 확인",
+          "임차인 전입일 2024-08-30 확인",
+          "최선순위 설정일자 이전 전입 기재 발견",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
+        ],
+        "confidence": "MEDIUM",
+        "assumedAmountLabel": "임차보증금 인수 가능성 있음 — 추가 확인 필요"
+      },
+      "occupancyAnalysis": {
+        "occupant": "임차인 점유",
+        "tenantOpposability": "가능성 있음 — 추가 확인 필요",
+        "evictionRisk": "high",
+        "notes": "현황조사서 기반 1차 참고정보입니다.",
+        "reasons": [
+          "현황조사 임차인·점유관계인 1명 확인",
+          "임차인 전입일 2024-08-30 확인",
+          "최선순위 설정일자 이전 전입 기재 발견"
+        ],
+        "confidence": "MEDIUM"
+      },
+      "additionalCosts": {
+        "managementFeeStatus": "unknown",
+        "managementFeeAmount": null,
+        "notes": "체납관리비 등 추가 비용은 관리사무소 등에 확인해야 합니다."
+      },
+      "documents": {
+        "saleSpecificationUrl": null,
+        "statusReportUrl": null,
+        "appraisalReportUrl": null,
+        "courtUrl": null
+      },
+      "documentsAvailability": "SESSION_ONLY",
+      "isBootstrapItem": false,
+      "isSample": false,
+      "source": {
+        "name": "대한민국 법원경매정보",
+        "url": "https://www.courtauction.go.kr/pgj/index.on"
+      },
+      "analysisStatus": "AVAILABLE",
+      "analysisConfidence": "MEDIUM",
+      "analysisReasons": [
+        "최선순위 설정일자 2025-02-21 확인",
+        "현황조사 임차인·점유관계인 1명 확인",
+        "임차인 전입일 2024-08-30 확인",
+        "최선순위 설정일자 이전 전입 기재 발견",
+        "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
+      ],
+      "assumedAmountLabel": "임차보증금 인수 가능성 있음 — 추가 확인 필요",
+      "auctionAnalysisSource": {
+        "checkedAt": "2026-12-27T01:11:14.866Z",
+        "sources": {
+          "detail": "AVAILABLE",
+          "statusReport": "AVAILABLE",
+          "saleSpecification": "UNAVAILABLE",
+          "appraisalReport": "AVAILABLE"
+        },
+        "benchmarkReference": "2025. 2. 21. 근저당권",
+        "benchmarkDate": "2025-02-21",
+        "nonExtinguishedRights": null,
+        "specialSaleConditions": "본건 매각물건 관련 별지 양천구(2026.09.30.자) 및 ㈜한국토지신탁(2026.10.29.자) 사실조회 회신서 참조하고, 자세한 사항은 양천구 및 ㈜한국토지신탁에게 문의요.",
+        "occupancySummary": "임차인 점유",
+        "investigationStatus": "확인됨",
+        "tenants": [
+          {
+            "role": "임차인 또는 점유관계인",
+            "occupancyPart": null,
+            "use": null,
+            "occupancyPeriod": null,
+            "deposit": "245,000,000",
+            "monthlyRent": null,
+            "moveInDate": "2024-08-30",
+            "fixedDate": null,
+            "distributionRequest": "확인 필요",
+            "comparison": "BEFORE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "B000212:20250130014069:1",
+      "city": "서울",
+      "district": "영등포구",
+      "apartmentName": "아파트명 확인 필요",
+      "address": "서울특별시 영등포구 영등포동1가 145 제3층 제308호",
+      "caseNumber": "2025타경14069",
+      "court": "서울남부지방법원",
+      "courtOfficeCode": "B000212",
+      "itemNumber": "1",
+      "propertyType": "아파트",
+      "classificationStatus": "VERIFIED_COURT_CODE",
+      "latitude": 37.517203,
+      "longitude": 126.9127312,
+      "geocodeStatus": "CACHED",
+      "buildingUnit": "제3층 제308호",
+      "exclusiveAreaM2": 14.24,
+      "floor": 3,
+      "totalFloors": null,
+      "appraisalPrice": 129000000,
+      "minimumPrice": 129000000,
+      "failedCount": 1,
+      "auctionDate": "2027-01-20",
+      "firstSeenAt": "2026-11-01T00:40:48.778Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
+      "failedAt": "2026-12-27T01:10:27.169Z",
+      "statusUpdatedAt": "2026-12-27T01:10:27.169Z",
+      "history": [
+        {
+          "date": "2026-11-01T00:40:48.778Z",
+          "type": "FIRST_SEEN",
+          "previousValue": null,
+          "newValue": "처음 수집"
+        },
+        {
+          "date": "2026-11-26T03:56:17.852Z",
+          "type": "REMOVED",
+          "previousValue": "UPCOMING",
+          "newValue": "REMOVED"
+        },
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "FAILED",
+          "previousValue": 0,
+          "newValue": 1
+        },
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "AUCTION_DATE_CHANGED",
+          "previousValue": "2026-11-25",
+          "newValue": "2027-01-20"
+        }
+      ],
+      "normalizedStatus": "UPCOMING",
+      "sourceStatus": {
+        "progressCode": "0002100001",
+        "itemStatusCode": "01",
+        "progressing": "Y"
+      },
+      "status": "failed",
+      "recentDealPrice": null,
+      "recentDealDate": null,
+      "rightsAnalysis": {
+        "status": "reviewed",
+        "riskLevel": "unknown",
+        "benchmarkRight": "최선순위 설정일자 참고정보",
+        "benchmarkRightDate": "2024-01-23",
+        "seniorTenant": null,
+        "juniorTenant": null,
+        "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
+        "assumedAmount": null,
+        "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
+        "reasons": [
+          "최선순위 설정일자 2024-01-23 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+          "특별매각조건 또는 물건 비고 기재 있음"
+        ],
+        "confidence": "LOW",
+        "assumedAmountLabel": "자동 산정 불가"
+      },
+      "occupancyAnalysis": {
+        "occupant": "점유관계 불명",
+        "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
+        "evictionRisk": "unknown",
+        "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
+        "reasons": [
+          "현황조사 임차인 명세에 별도 기재 없음"
+        ],
+        "confidence": "LOW"
+      },
+      "additionalCosts": {
+        "managementFeeStatus": "unknown",
+        "managementFeeAmount": null,
+        "notes": "체납관리비 등 추가 비용은 관리사무소 등에 확인해야 합니다."
+      },
+      "documents": {
+        "saleSpecificationUrl": null,
+        "statusReportUrl": null,
+        "appraisalReportUrl": null,
+        "courtUrl": null
+      },
+      "documentsAvailability": "SESSION_ONLY",
+      "isBootstrapItem": false,
+      "isSample": false,
+      "source": {
+        "name": "대한민국 법원경매정보",
+        "url": "https://www.courtauction.go.kr/pgj/index.on"
+      },
+      "analysisStatus": "PARTIAL",
+      "analysisConfidence": "LOW",
+      "analysisReasons": [
+        "최선순위 설정일자 2024-01-23 확인",
+        "현황조사 임차인 명세에 별도 기재 없음",
+        "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+        "특별매각조건 또는 물건 비고 기재 있음"
+      ],
+      "assumedAmountLabel": "자동 산정 불가",
+      "auctionAnalysisSource": {
+        "checkedAt": "2026-12-27T01:11:17.418Z",
+        "sources": {
+          "detail": "AVAILABLE",
+          "statusReport": "AVAILABLE",
+          "saleSpecification": "UNAVAILABLE",
+          "appraisalReport": "AVAILABLE"
+        },
+        "benchmarkReference": "2024. 1. 23. 압류",
+        "benchmarkDate": "2024-01-23",
+        "nonExtinguishedRights": null,
+        "specialSaleConditions": "특별매각조건: 채권자는 매수인에 대해 배당받지 못하는 잔액에 대한 임대차보증금 반환청구권을 포기하고, 임차권등기를 말소하는 것을 조건으로 매각",
+        "occupancySummary": "점유관계 불명",
+        "investigationStatus": "확인 필요",
+        "tenants": []
+      }
+    },
+    {
+      "id": "B000212:20260130000073:1",
+      "city": "서울",
+      "district": "구로구",
+      "apartmentName": "금강아파트",
+      "address": "서울특별시 구로구 오류동 335 금강아파트 제102동 제14층 제1403호",
+      "caseNumber": "2026타경73",
+      "court": "서울남부지방법원",
+      "courtOfficeCode": "B000212",
+      "itemNumber": "1",
+      "propertyType": "아파트",
+      "classificationStatus": "VERIFIED_COURT_CODE",
+      "latitude": 37.4930078,
+      "longitude": 126.8476571,
+      "geocodeStatus": "OK",
+      "buildingUnit": "제102동 제14층 제1403호",
+      "exclusiveAreaM2": 84.96,
+      "floor": 14,
+      "totalFloors": null,
+      "appraisalPrice": 517000000,
+      "minimumPrice": 517000000,
+      "failedCount": 0,
+      "auctionDate": "2027-01-20",
+      "firstSeenAt": "2026-12-27T01:10:27.169Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
+      "failedAt": null,
+      "statusUpdatedAt": "2026-12-27T01:10:27.169Z",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "FIRST_SEEN",
+          "previousValue": null,
+          "newValue": "처음 수집"
+        }
+      ],
+      "normalizedStatus": "UPCOMING",
+      "sourceStatus": {
+        "progressCode": "0002100001",
+        "itemStatusCode": "01",
+        "progressing": "Y"
+      },
+      "status": "new",
+      "recentDealPrice": null,
+      "recentDealDate": null,
+      "rightsAnalysis": {
+        "status": "unavailable",
+        "riskLevel": "unknown",
+        "benchmarkRight": null,
+        "benchmarkRightDate": null,
+        "seniorTenant": null,
+        "juniorTenant": null,
+        "survivingRights": null,
+        "assumedAmount": null,
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE",
+        "assumedAmountLabel": "자동 산정 불가"
+      },
+      "occupancyAnalysis": {
+        "occupant": null,
+        "tenantOpposability": null,
+        "evictionRisk": "unknown",
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE"
+      },
+      "additionalCosts": {
+        "managementFeeStatus": "unknown",
+        "managementFeeAmount": null,
+        "notes": "체납관리비 등 추가 비용은 관리사무소 등에 확인해야 합니다."
+      },
+      "documents": {
+        "saleSpecificationUrl": null,
+        "statusReportUrl": null,
+        "appraisalReportUrl": null,
+        "courtUrl": null
+      },
+      "documentsAvailability": "UNAVAILABLE",
+      "isBootstrapItem": false,
+      "isSample": false,
+      "source": {
+        "name": "대한민국 법원경매정보",
+        "url": "https://www.courtauction.go.kr/pgj/index.on"
+      },
+      "analysisStatus": "UNAVAILABLE",
+      "analysisConfidence": "UNAVAILABLE",
+      "analysisReasons": [
+        "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+      ],
+      "assumedAmountLabel": "자동 산정 불가",
+      "auctionAnalysisSource": null
+    },
+    {
+      "id": "B000212:20260130000197:1",
+      "city": "서울",
+      "district": "양천구",
+      "apartmentName": "길훈아파트",
+      "address": "서울특별시 양천구 신월동 341-1 길훈아파트 제3동 제4층 제402호",
+      "caseNumber": "2026타경197",
+      "court": "서울남부지방법원",
+      "courtOfficeCode": "B000212",
+      "itemNumber": "1",
+      "propertyType": "아파트",
+      "classificationStatus": "VERIFIED_COURT_CODE",
+      "latitude": 37.5236427,
+      "longitude": 126.8309174,
+      "geocodeStatus": "OK",
+      "buildingUnit": "제3동 제4층 제402호",
+      "exclusiveAreaM2": 49.77,
+      "floor": 4,
+      "totalFloors": null,
+      "appraisalPrice": 406000000,
+      "minimumPrice": 406000000,
+      "failedCount": 0,
+      "auctionDate": "2027-01-20",
+      "firstSeenAt": "2026-12-27T01:10:27.169Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
+      "failedAt": null,
+      "statusUpdatedAt": "2026-12-27T01:10:27.169Z",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "FIRST_SEEN",
+          "previousValue": null,
+          "newValue": "처음 수집"
+        }
+      ],
+      "normalizedStatus": "UPCOMING",
+      "sourceStatus": {
+        "progressCode": "0002100001",
+        "itemStatusCode": "01",
+        "progressing": "Y"
+      },
+      "status": "new",
+      "recentDealPrice": null,
+      "recentDealDate": null,
+      "rightsAnalysis": {
+        "status": "unavailable",
+        "riskLevel": "unknown",
+        "benchmarkRight": null,
+        "benchmarkRightDate": null,
+        "seniorTenant": null,
+        "juniorTenant": null,
+        "survivingRights": null,
+        "assumedAmount": null,
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE",
+        "assumedAmountLabel": "자동 산정 불가"
+      },
+      "occupancyAnalysis": {
+        "occupant": null,
+        "tenantOpposability": null,
+        "evictionRisk": "unknown",
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE"
+      },
+      "additionalCosts": {
+        "managementFeeStatus": "unknown",
+        "managementFeeAmount": null,
+        "notes": "체납관리비 등 추가 비용은 관리사무소 등에 확인해야 합니다."
+      },
+      "documents": {
+        "saleSpecificationUrl": null,
+        "statusReportUrl": null,
+        "appraisalReportUrl": null,
+        "courtUrl": null
+      },
+      "documentsAvailability": "UNAVAILABLE",
+      "isBootstrapItem": false,
+      "isSample": false,
+      "source": {
+        "name": "대한민국 법원경매정보",
+        "url": "https://www.courtauction.go.kr/pgj/index.on"
+      },
+      "analysisStatus": "UNAVAILABLE",
+      "analysisConfidence": "UNAVAILABLE",
+      "analysisReasons": [
+        "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+      ],
+      "assumedAmountLabel": "자동 산정 불가",
+      "auctionAnalysisSource": null
+    },
+    {
+      "id": "B000212:20260130005375:1",
+      "city": "서울",
+      "district": "양천구",
+      "apartmentName": "학마을아파트",
+      "address": "서울특별시 양천구 신정동 1293 학마을아파트 제102동 제12층 제1205호",
+      "caseNumber": "2026타경5375",
+      "court": "서울남부지방법원",
+      "courtOfficeCode": "B000212",
+      "itemNumber": "1",
+      "propertyType": "아파트",
+      "classificationStatus": "VERIFIED_COURT_CODE",
+      "latitude": 37.5080577,
+      "longitude": 126.8443201,
+      "geocodeStatus": "OK",
+      "buildingUnit": "제102동 제12층 제1205호",
+      "exclusiveAreaM2": 49.99,
+      "floor": 12,
+      "totalFloors": null,
+      "appraisalPrice": 605000000,
+      "minimumPrice": 605000000,
+      "failedCount": 0,
+      "auctionDate": "2027-01-20",
+      "firstSeenAt": "2026-12-27T01:10:27.169Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
+      "failedAt": null,
+      "statusUpdatedAt": "2026-12-27T01:10:27.169Z",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "FIRST_SEEN",
+          "previousValue": null,
+          "newValue": "처음 수집"
+        }
+      ],
+      "normalizedStatus": "UPCOMING",
+      "sourceStatus": {
+        "progressCode": "0002100001",
+        "itemStatusCode": "01",
+        "progressing": "Y"
+      },
+      "status": "new",
+      "recentDealPrice": null,
+      "recentDealDate": null,
+      "rightsAnalysis": {
+        "status": "unavailable",
+        "riskLevel": "unknown",
+        "benchmarkRight": null,
+        "benchmarkRightDate": null,
+        "seniorTenant": null,
+        "juniorTenant": null,
+        "survivingRights": null,
+        "assumedAmount": null,
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE",
+        "assumedAmountLabel": "자동 산정 불가"
+      },
+      "occupancyAnalysis": {
+        "occupant": null,
+        "tenantOpposability": null,
+        "evictionRisk": "unknown",
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE"
+      },
+      "additionalCosts": {
+        "managementFeeStatus": "unknown",
+        "managementFeeAmount": null,
+        "notes": "체납관리비 등 추가 비용은 관리사무소 등에 확인해야 합니다."
+      },
+      "documents": {
+        "saleSpecificationUrl": null,
+        "statusReportUrl": null,
+        "appraisalReportUrl": null,
+        "courtUrl": null
+      },
+      "documentsAvailability": "UNAVAILABLE",
+      "isBootstrapItem": false,
+      "isSample": false,
+      "source": {
+        "name": "대한민국 법원경매정보",
+        "url": "https://www.courtauction.go.kr/pgj/index.on"
+      },
+      "analysisStatus": "UNAVAILABLE",
+      "analysisConfidence": "UNAVAILABLE",
+      "analysisReasons": [
+        "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+      ],
+      "assumedAmountLabel": "자동 산정 불가",
+      "auctionAnalysisSource": null
+    },
+    {
+      "id": "B000212:20260130005762:1",
+      "city": "서울",
+      "district": "영등포구",
+      "apartmentName": "미주프라자아파트",
+      "address": "서울특별시 영등포구 문래동6가 56-1 미주프라자아파트 제101동 제5층 제504호",
+      "caseNumber": "2026타경5762",
+      "court": "서울남부지방법원",
+      "courtOfficeCode": "B000212",
+      "itemNumber": "1",
+      "propertyType": "아파트",
+      "classificationStatus": "VERIFIED_COURT_CODE",
+      "latitude": 37.518329,
+      "longitude": 126.888681,
+      "geocodeStatus": "OK",
+      "buildingUnit": "제101동 제5층 제504호",
+      "exclusiveAreaM2": 59.94,
+      "floor": 5,
+      "totalFloors": null,
+      "appraisalPrice": 599000000,
+      "minimumPrice": 599000000,
+      "failedCount": 0,
+      "auctionDate": "2027-01-20",
+      "firstSeenAt": "2026-12-27T01:10:27.169Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
+      "failedAt": null,
+      "statusUpdatedAt": "2026-12-27T01:10:27.169Z",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "FIRST_SEEN",
+          "previousValue": null,
+          "newValue": "처음 수집"
+        }
+      ],
+      "normalizedStatus": "UPCOMING",
+      "sourceStatus": {
+        "progressCode": "0002100001",
+        "itemStatusCode": "01",
+        "progressing": "Y"
+      },
+      "status": "new",
+      "recentDealPrice": null,
+      "recentDealDate": null,
+      "rightsAnalysis": {
+        "status": "unavailable",
+        "riskLevel": "unknown",
+        "benchmarkRight": null,
+        "benchmarkRightDate": null,
+        "seniorTenant": null,
+        "juniorTenant": null,
+        "survivingRights": null,
+        "assumedAmount": null,
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE",
+        "assumedAmountLabel": "자동 산정 불가"
+      },
+      "occupancyAnalysis": {
+        "occupant": null,
+        "tenantOpposability": null,
+        "evictionRisk": "unknown",
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE"
+      },
+      "additionalCosts": {
+        "managementFeeStatus": "unknown",
+        "managementFeeAmount": null,
+        "notes": "체납관리비 등 추가 비용은 관리사무소 등에 확인해야 합니다."
+      },
+      "documents": {
+        "saleSpecificationUrl": null,
+        "statusReportUrl": null,
+        "appraisalReportUrl": null,
+        "courtUrl": null
+      },
+      "documentsAvailability": "UNAVAILABLE",
+      "isBootstrapItem": false,
+      "isSample": false,
+      "source": {
+        "name": "대한민국 법원경매정보",
+        "url": "https://www.courtauction.go.kr/pgj/index.on"
+      },
+      "analysisStatus": "UNAVAILABLE",
+      "analysisConfidence": "UNAVAILABLE",
+      "analysisReasons": [
+        "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+      ],
+      "assumedAmountLabel": "자동 산정 불가",
+      "auctionAnalysisSource": null
+    },
+    {
+      "id": "B000212:20260130005882:1",
+      "city": "서울",
+      "district": "구로구",
+      "apartmentName": "오류동역솔리스타",
+      "address": "서울특별시 구로구 오류동 75-2 오류동역솔리스타 제11층 제1110호",
+      "caseNumber": "2026타경5882",
+      "court": "서울남부지방법원",
+      "courtOfficeCode": "B000212",
+      "itemNumber": "1",
+      "propertyType": "아파트",
+      "classificationStatus": "VERIFIED_COURT_CODE",
+      "latitude": 37.4940123,
+      "longitude": 126.8407905,
+      "geocodeStatus": "OK",
+      "buildingUnit": "제11층 제1110호",
+      "exclusiveAreaM2": 18.01,
+      "floor": 11,
+      "totalFloors": null,
+      "appraisalPrice": 98000000,
+      "minimumPrice": 98000000,
+      "failedCount": 0,
+      "auctionDate": "2027-01-20",
+      "firstSeenAt": "2026-12-27T01:10:27.169Z",
+      "lastSeenAt": "2026-12-27T01:10:27.169Z",
+      "failedAt": null,
+      "statusUpdatedAt": "2026-12-27T01:10:27.169Z",
+      "history": [
+        {
+          "date": "2026-12-27T01:10:27.169Z",
+          "type": "FIRST_SEEN",
+          "previousValue": null,
+          "newValue": "처음 수집"
+        }
+      ],
+      "normalizedStatus": "UPCOMING",
+      "sourceStatus": {
+        "progressCode": "0002100001",
+        "itemStatusCode": "01",
+        "progressing": "Y"
+      },
+      "status": "new",
+      "recentDealPrice": null,
+      "recentDealDate": null,
+      "rightsAnalysis": {
+        "status": "unavailable",
+        "riskLevel": "unknown",
+        "benchmarkRight": null,
+        "benchmarkRightDate": null,
+        "seniorTenant": null,
+        "juniorTenant": null,
+        "survivingRights": null,
+        "assumedAmount": null,
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE",
+        "assumedAmountLabel": "자동 산정 불가"
+      },
+      "occupancyAnalysis": {
+        "occupant": null,
+        "tenantOpposability": null,
+        "evictionRisk": "unknown",
+        "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+        "reasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "confidence": "UNAVAILABLE"
+      },
+      "additionalCosts": {
+        "managementFeeStatus": "unknown",
+        "managementFeeAmount": null,
+        "notes": "체납관리비 등 추가 비용은 관리사무소 등에 확인해야 합니다."
+      },
+      "documents": {
+        "saleSpecificationUrl": null,
+        "statusReportUrl": null,
+        "appraisalReportUrl": null,
+        "courtUrl": null
+      },
+      "documentsAvailability": "UNAVAILABLE",
+      "isBootstrapItem": false,
+      "isSample": false,
+      "source": {
+        "name": "대한민국 법원경매정보",
+        "url": "https://www.courtauction.go.kr/pgj/index.on"
+      },
+      "analysisStatus": "UNAVAILABLE",
+      "analysisConfidence": "UNAVAILABLE",
+      "analysisReasons": [
+        "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+      ],
+      "assumedAmountLabel": "자동 산정 불가",
+      "auctionAnalysisSource": null
     }
   ]
 }
