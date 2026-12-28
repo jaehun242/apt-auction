@@ -9709,7 +9709,7 @@
       "apartmentNameFingerprint": "25af58d8d69f8008923b",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:10.800Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.769Z"
     },
     "B000213:20250130013946:1": {
       "itemFingerprint": "778fb89fc1115c312069",
@@ -18350,8 +18350,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20250130000491:1": {
-      "itemFingerprint": "3c9f7f5e466f5c457e31",
-      "checkedAt": "2026-12-08T07:39:08.976Z",
+      "itemFingerprint": "d135dae59c6904aab546",
+      "checkedAt": "2026-12-28T01:58:03.087Z",
       "sourceVersion": "D272C4F4AC1986DA685B742F5A1F7A16:20261113:20261228",
       "documents": {
         "detail": {
@@ -18410,7 +18410,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-08T07:39:08.976Z",
+          "checkedAt": "2026-12-28T01:58:03.087Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -29126,7 +29126,7 @@
       "apartmentNameFingerprint": "f7bb4c9381722512befb",
       "apartmentName": "삼화아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.642Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.771Z"
     },
     "B000412:20250130006014:1": {
       "itemFingerprint": "49202e2d3f770908c29a",
@@ -40261,7 +40261,7 @@
       "apartmentNameFingerprint": "2de8c42ed4292956585f",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.642Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.770Z"
     },
     "B000215:20250130051362:1": {
       "itemFingerprint": "c436f1a9cb288fc77631",
@@ -62688,7 +62688,7 @@
       "apartmentNameFingerprint": "e76236efbe841999f9ba",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.643Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.771Z"
     },
     "B000414:20250130001888:2": {
       "itemFingerprint": "4ec8cc2439f6ae177f50",
@@ -62773,7 +62773,7 @@
       "apartmentNameFingerprint": "ae6550b26aca61741c59",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.643Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.771Z"
     },
     "B000414:20250130002218:1": {
       "itemFingerprint": "6738791197eadb350183",
@@ -84530,8 +84530,8 @@
       "apartmentNameCheckedAt": "2026-11-23T02:19:49.949Z"
     },
     "B000412:20220130108157:1": {
-      "itemFingerprint": "bc8d0be4a3df1e2162e8",
-      "checkedAt": "2026-12-08T07:39:05.634Z",
+      "itemFingerprint": "18c58a8579968d9147b5",
+      "checkedAt": "2026-12-28T01:57:59.863Z",
       "sourceVersion": "C2AEAA80AC19861E0162986E7D2E80B7:20260921:20261228",
       "documents": {
         "detail": {
@@ -84590,7 +84590,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-08T07:39:05.634Z",
+          "checkedAt": "2026-12-28T01:57:59.863Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -85200,8 +85200,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20250130006216:1": {
-      "itemFingerprint": "359cb63a843b0063edb3",
-      "checkedAt": "2026-12-08T07:39:28.790Z",
+      "itemFingerprint": "d78b762c4bf0b08deb03",
+      "checkedAt": "2026-12-28T01:58:14.477Z",
       "sourceVersion": "CF4D089EAC19861F0091DD04DC4792C8:20260805:20261228",
       "documents": {
         "detail": {
@@ -85266,7 +85266,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-08T07:39:28.790Z",
+          "checkedAt": "2026-12-28T01:58:14.477Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -89593,7 +89593,7 @@
       "apartmentNameFingerprint": "0472b07f21d725e1153f",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.642Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.770Z"
     },
     "B000213:20250130013714:1": {
       "itemFingerprint": "23463e4521f6c5566841",
@@ -92983,7 +92983,7 @@
       "apartmentNameFingerprint": "4a10c05ed57ef77afd69",
       "apartmentName": "삼각아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.642Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.770Z"
     },
     "B000215:20260130000026:1": {
       "itemFingerprint": "b9218488d45df0987989",
@@ -124867,8 +124867,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20250130006270:1": {
-      "itemFingerprint": "650cd1f3733a2a24c2c9",
-      "checkedAt": "2026-12-08T07:39:34.197Z",
+      "itemFingerprint": "fc1a0b5040d833e53383",
+      "checkedAt": "2026-12-28T01:58:20.649Z",
       "sourceVersion": "FEBD0E71AC19861E506331948CDFB5C1:20260818:20261228",
       "documents": {
         "detail": {
@@ -124927,7 +124927,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-08T07:39:34.197Z",
+          "checkedAt": "2026-12-28T01:58:20.649Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -124946,8 +124946,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005053:1": {
-      "itemFingerprint": "aaeb22c3d7f84071f9ef",
-      "checkedAt": "2026-12-08T07:39:40.376Z",
+      "itemFingerprint": "547b2eee6e0b3926c908",
+      "checkedAt": "2026-12-28T01:58:26.249Z",
       "sourceVersion": "FEBD2231AC19861F72D1B1C3A9A8A6A8:20260818:20261228",
       "documents": {
         "detail": {
@@ -125012,7 +125012,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-08T07:39:40.376Z",
+          "checkedAt": "2026-12-28T01:58:26.249Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -125044,8 +125044,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005196:1": {
-      "itemFingerprint": "68424e37486f4ace8792",
-      "checkedAt": "2026-12-08T07:39:46.063Z",
+      "itemFingerprint": "089eda49423dc95a6307",
+      "checkedAt": "2026-12-28T01:58:33.552Z",
       "sourceVersion": "FEBD3F1FAC19861F72D1B1C360562F65:20260818:20261228",
       "documents": {
         "detail": {
@@ -125110,7 +125110,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-08T07:39:46.063Z",
+          "checkedAt": "2026-12-28T01:58:33.552Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -125142,8 +125142,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005232:1": {
-      "itemFingerprint": "7568914faf6a6ab40e3b",
-      "checkedAt": "2026-12-08T07:39:51.591Z",
+      "itemFingerprint": "a5506dd552f4ca871971",
+      "checkedAt": "2026-12-28T01:58:39.414Z",
       "sourceVersion": "9E2BC3F4AC1986DB29A2F63424E77855:20260914:20261228",
       "documents": {
         "detail": {
@@ -125204,7 +125204,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-08T07:39:51.591Z",
+          "checkedAt": "2026-12-28T01:58:39.414Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -138952,7 +138952,7 @@
       "apartmentNameFingerprint": "1516d11f37e35278d284",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.191Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.770Z"
     },
     "B000212:20260130004782:1": {
       "itemFingerprint": "87d7f66aa6a1892659d8",
@@ -142294,7 +142294,7 @@
       "apartmentNameFingerprint": "ebce956288d5aee588f4",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.642Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.770Z"
     },
     "B000213:20250130013868:1": {
       "itemFingerprint": "8975080ad900066f8bd2",
@@ -142556,7 +142556,7 @@
       "apartmentNameFingerprint": "c0151a2229736ecc806e",
       "apartmentName": "우성아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.642Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.770Z"
     },
     "B000213:20260130000045:1": {
       "itemFingerprint": "5561cacefc8581f1091e",
@@ -144248,7 +144248,7 @@
       "apartmentNameFingerprint": "25d3f9044acfc82891c6",
       "apartmentName": "삼풍아파트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:10.800Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.769Z"
     },
     "B000210:20260130101212:1": {
       "itemFingerprint": "4a79feab201c9c3b1189",
@@ -144331,7 +144331,7 @@
       "apartmentNameFingerprint": "c7e4ae7b6e7c95427eac",
       "apartmentName": "청암빌라트",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:10.800Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.769Z"
     },
     "B000210:20260130101475:1": {
       "itemFingerprint": "8c604093bc24f8c57339",
@@ -146581,7 +146581,7 @@
       "apartmentNameFingerprint": "dd3045b98d5ae5397ec2",
       "apartmentName": "아파트명 확인 필요",
       "apartmentNameSource": "unavailable",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:13.642Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.770Z"
     },
     "B000410:20260130010904:1": {
       "itemFingerprint": "02dd66eb609dc69bede2",
@@ -152242,7 +152242,7 @@
       "apartmentNameFingerprint": "c13f7f715bdc75e7b242",
       "apartmentName": "벨루스빌",
       "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:10.800Z"
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.769Z"
     },
     "B000210:20260130100984:1": {
       "itemFingerprint": "3ac3c82a06fd3b0b3218",
@@ -416616,8 +416616,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20250130006156:1": {
-      "itemFingerprint": "67596beb56b47300e5bd",
-      "checkedAt": "2026-12-14T10:08:53.217Z",
+      "itemFingerprint": "a45e670d59c4cfd2b8a4",
+      "checkedAt": "2026-12-28T01:58:09.138Z",
       "sourceVersion": "BDBA50B1AC1986DA70073C8DC1E46816:20261116:20261228",
       "documents": {
         "detail": {
@@ -416682,7 +416682,7 @@
           "confidence": "MEDIUM"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-14T10:08:53.217Z",
+          "checkedAt": "2026-12-28T01:58:09.138Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -416891,8 +416891,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005300:1": {
-      "itemFingerprint": "4053bcad386d8639f368",
-      "checkedAt": "2026-12-14T10:09:01.223Z",
+      "itemFingerprint": "13497de7cf19774a3cce",
+      "checkedAt": "2026-12-28T01:58:46.375Z",
       "sourceVersion": "4251E810AC1986DA25EFE0272B1E9E98:20261016:20261228",
       "documents": {
         "detail": {
@@ -416951,7 +416951,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-14T10:09:01.223Z",
+          "checkedAt": "2026-12-28T01:58:46.375Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -416970,8 +416970,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005303:1": {
-      "itemFingerprint": "515ca9a257305996e3e0",
-      "checkedAt": "2026-12-14T10:09:04.432Z",
+      "itemFingerprint": "c770e9c3cab720477c8b",
+      "checkedAt": "2026-12-28T01:58:51.821Z",
       "sourceVersion": "4251EC67AC19861E23700D10DA9D38B1:20261016:20261228",
       "documents": {
         "detail": {
@@ -417036,7 +417036,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-14T10:09:04.432Z",
+          "checkedAt": "2026-12-28T01:58:51.821Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -417068,8 +417068,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005343:1": {
-      "itemFingerprint": "f194d4b7a4875a477184",
-      "checkedAt": "2026-12-14T10:09:07.610Z",
+      "itemFingerprint": "84c993787d30f9dea3ad",
+      "checkedAt": "2026-12-28T01:58:56.524Z",
       "sourceVersion": "ACA7AE1EAC1986DA77B127CF5E918F3D:20260917:20261228",
       "documents": {
         "detail": {
@@ -417128,7 +417128,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-14T10:09:07.610Z",
+          "checkedAt": "2026-12-28T01:58:56.524Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -417147,8 +417147,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005365:1": {
-      "itemFingerprint": "82693c3a3bb61e65feb9",
-      "checkedAt": "2026-12-14T10:09:10.797Z",
+      "itemFingerprint": "345d23d8cd63126177fa",
+      "checkedAt": "2026-12-28T01:59:01.725Z",
       "sourceVersion": "4251FCB0AC19861F6878E466A86F442D:20261016:20261228",
       "documents": {
         "detail": {
@@ -417207,7 +417207,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-14T10:09:10.797Z",
+          "checkedAt": "2026-12-28T01:59:01.725Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -417226,8 +417226,8 @@
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005407:1": {
-      "itemFingerprint": "2d527dc9ef6314083bf0",
-      "checkedAt": "2026-12-14T10:09:14.161Z",
+      "itemFingerprint": "8698184c5835319fa3bc",
+      "checkedAt": "2026-12-28T01:59:07.573Z",
       "sourceVersion": "43DEF8B0AC1986DB6AA892F64D8FB711:20261016:20261228",
       "documents": {
         "detail": {
@@ -417286,7 +417286,7 @@
           "confidence": "LOW"
         },
         "auctionAnalysisSource": {
-          "checkedAt": "2026-12-14T10:09:14.161Z",
+          "checkedAt": "2026-12-28T01:59:07.573Z",
           "sources": {
             "detail": "AVAILABLE",
             "statusReport": "AVAILABLE",
@@ -426758,730 +426758,6 @@
       },
       "analysisPolicyVersion": 2
     },
-    "B000210:20260130000147:1": {
-      "itemFingerprint": "eb55e382e1156c0d8d71",
-      "checkedAt": "2026-12-27T01:10:56.650Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000210:20260130100312:1": {
-      "itemFingerprint": "f7829a59818f94b60287",
-      "checkedAt": "2026-12-27T01:10:59.206Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000210:20260130100421:1": {
-      "itemFingerprint": "dc2bc51a6c327f4b22fc",
-      "checkedAt": "2026-12-27T01:11:00.391Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000210:20260130100835:1": {
-      "itemFingerprint": "621e3fe933d8e9514384",
-      "checkedAt": "2026-12-27T01:11:01.572Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000210:20260130101498:1": {
-      "itemFingerprint": "4656d5e4383f131a49b3",
-      "checkedAt": "2026-12-27T01:11:02.750Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000210:20260130101630:1": {
-      "itemFingerprint": "a5e41d9c9a6751fa73e7",
-      "checkedAt": "2026-12-27T01:11:03.929Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000210:20260130101771:1": {
-      "itemFingerprint": "351beb8ac6782bdf7bfe",
-      "checkedAt": "2026-12-27T01:11:05.111Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000211:20260130050334:1": {
-      "itemFingerprint": "bc3196b2249e909992b9",
-      "checkedAt": "2026-12-27T01:11:06.292Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2,
-      "apartmentNameFingerprint": "3190aa5f84308c140c9b",
-      "apartmentName": "상리제나우스",
-      "apartmentNameSource": "previousState",
-      "apartmentNameCheckedAt": "2026-12-27T01:13:10.801Z"
-    },
-    "B000211:20260130050400:1": {
-      "itemFingerprint": "2602bd35652689514916",
-      "checkedAt": "2026-12-27T01:11:07.476Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000211:20260130050440:1": {
-      "itemFingerprint": "44acee8b83cd20837102",
-      "checkedAt": "2026-12-27T01:11:08.660Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000211:20260130050916:1": {
-      "itemFingerprint": "6306a1f51297fdf89cf2",
-      "checkedAt": "2026-12-27T01:11:09.839Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
-    "B000212:20250130011319:1": {
-      "itemFingerprint": "d275673737c24f7b499b",
-      "checkedAt": "2026-12-27T01:11:11.016Z",
-      "sourceVersion": null,
-      "documents": {
-        "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
-        },
-        "statusReport": {
-          "available": false,
-          "error": null
-        },
-        "saleSpecification": {
-          "available": false,
-          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
-        },
-        "appraisal": {
-          "available": false,
-          "directUrlAvailable": false,
-          "reason": "직접 URL을 저장하지 않음"
-        }
-      },
-      "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
-        "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-        ],
-        "assumedAmountLabel": "자동 산정 불가",
-        "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
-          "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
-        },
-        "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
-          "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
-          ],
-          "confidence": "UNAVAILABLE"
-        },
-        "auctionAnalysisSource": null
-      },
-      "analysisPolicyVersion": 2
-    },
     "B000212:20250130012352:1": {
       "itemFingerprint": "6b46ee9581be749a4072",
       "checkedAt": "2026-12-27T01:11:14.866Z",
@@ -427580,9 +426856,871 @@
       },
       "analysisPolicyVersion": 2
     },
+    "B000210:20260130000147:1": {
+      "itemFingerprint": "eb55e382e1156c0d8d71",
+      "checkedAt": "2026-12-28T01:56:51.592Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000210:20260130100312:1": {
+      "itemFingerprint": "f7829a59818f94b60287",
+      "checkedAt": "2026-12-28T01:56:52.895Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000210:20260130100421:1": {
+      "itemFingerprint": "dc2bc51a6c327f4b22fc",
+      "checkedAt": "2026-12-28T01:56:54.171Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000210:20260130100835:1": {
+      "itemFingerprint": "621e3fe933d8e9514384",
+      "checkedAt": "2026-12-28T01:56:55.461Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000210:20260130101498:1": {
+      "itemFingerprint": "4656d5e4383f131a49b3",
+      "checkedAt": "2026-12-28T01:56:56.831Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000210:20260130101630:1": {
+      "itemFingerprint": "a5e41d9c9a6751fa73e7",
+      "checkedAt": "2026-12-28T01:56:58.344Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000210:20260130101771:1": {
+      "itemFingerprint": "351beb8ac6782bdf7bfe",
+      "checkedAt": "2026-12-28T01:56:59.634Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000211:20260130050334:1": {
+      "itemFingerprint": "bc3196b2249e909992b9",
+      "checkedAt": "2026-12-28T01:57:00.900Z",
+      "sourceVersion": "F7852845AC1906DA03100457DAEC6BE8:20261120:20270111",
+      "documents": {
+        "detail": {
+          "available": true,
+          "error": null
+        },
+        "statusReport": {
+          "available": true,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
+        "analysisReasons": [
+          "최선순위 설정일자 2024-07-09 확인",
+          "현황조사 임차인·점유관계인 1명 확인",
+          "임차인 전입일 2023-09-26 확인",
+          "최선순위 설정일자 이전 전입 기재 발견",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
+        ],
+        "assumedAmountLabel": "임차보증금 인수 가능성 있음 — 추가 확인 필요",
+        "rightsAnalysis": {
+          "status": "reviewed",
+          "riskLevel": "high",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2024-07-09",
+          "seniorTenant": "최선순위 설정일자 이전 전입 기재 — 대항력/인수 가능성 추가 확인 필요",
+          "juniorTenant": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
+          "assumedAmount": null,
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
+          "reasons": [
+            "최선순위 설정일자 2024-07-09 확인",
+            "현황조사 임차인·점유관계인 1명 확인",
+            "임차인 전입일 2023-09-26 확인",
+            "최선순위 설정일자 이전 전입 기재 발견",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
+          ],
+          "confidence": "LOW",
+          "assumedAmountLabel": "임차보증금 인수 가능성 있음 — 추가 확인 필요"
+        },
+        "occupancyAnalysis": {
+          "occupant": "임차인 점유",
+          "tenantOpposability": "가능성 있음 — 추가 확인 필요",
+          "evictionRisk": "high",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
+          "reasons": [
+            "현황조사 임차인·점유관계인 1명 확인",
+            "임차인 전입일 2023-09-26 확인",
+            "최선순위 설정일자 이전 전입 기재 발견"
+          ],
+          "confidence": "LOW"
+        },
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T01:57:00.900Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2024.07.09. 압류",
+          "benchmarkDate": "2024-07-09",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "임차인 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": [
+            {
+              "role": "임차인 또는 점유관계인",
+              "occupancyPart": "810호",
+              "use": null,
+              "occupancyPeriod": null,
+              "deposit": null,
+              "monthlyRent": null,
+              "moveInDate": "2023-09-26",
+              "fixedDate": null,
+              "distributionRequest": "확인 필요",
+              "comparison": "BEFORE"
+            }
+          ]
+        }
+      },
+      "analysisPolicyVersion": 2,
+      "apartmentNameFingerprint": "3190aa5f84308c140c9b",
+      "apartmentName": "상리제나우스",
+      "apartmentNameSource": "previousState",
+      "apartmentNameCheckedAt": "2026-12-28T02:03:10.769Z"
+    },
+    "B000211:20260130050400:1": {
+      "itemFingerprint": "2602bd35652689514916",
+      "checkedAt": "2026-12-28T01:57:06.868Z",
+      "sourceVersion": "F8CDCF3BAC1906E657195EA82D82B648:20261123:20270111",
+      "documents": {
+        "detail": {
+          "available": true,
+          "error": null
+        },
+        "statusReport": {
+          "available": true,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
+        "analysisReasons": [
+          "최선순위 설정일자 2020-07-16 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "reviewed",
+          "riskLevel": "unknown",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2020-07-16",
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
+          "assumedAmount": null,
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
+          "reasons": [
+            "최선순위 설정일자 2020-07-16 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
+          ],
+          "confidence": "LOW",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": "소유자 점유",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
+          "evictionRisk": "unknown",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
+          "reasons": [
+            "현황조사 임차인 명세에 별도 기재 없음"
+          ],
+          "confidence": "LOW"
+        },
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T01:57:06.868Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2020.07.16. 근저당권",
+          "benchmarkDate": "2020-07-16",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "소유자 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000211:20260130050440:1": {
+      "itemFingerprint": "44acee8b83cd20837102",
+      "checkedAt": "2026-12-28T01:57:13.624Z",
+      "sourceVersion": "FCAEA21EAC19061E6EF04EECCBF8F144:20261123:20270111",
+      "documents": {
+        "detail": {
+          "available": true,
+          "error": null
+        },
+        "statusReport": {
+          "available": true,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
+        "analysisReasons": [
+          "최선순위 설정일자 2015-09-15 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "reviewed",
+          "riskLevel": "unknown",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2015-09-15",
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
+          "assumedAmount": null,
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
+          "reasons": [
+            "최선순위 설정일자 2015-09-15 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
+          ],
+          "confidence": "LOW",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": "소유자 점유",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
+          "evictionRisk": "unknown",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
+          "reasons": [
+            "현황조사 임차인 명세에 별도 기재 없음"
+          ],
+          "confidence": "LOW"
+        },
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T01:57:13.624Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2015.09.15. 근저당권",
+          "benchmarkDate": "2015-09-15",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "소유자 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000211:20260130050916:1": {
+      "itemFingerprint": "6306a1f51297fdf89cf2",
+      "checkedAt": "2026-12-28T01:57:21.116Z",
+      "sourceVersion": "2AD4DC3FAC19061F6C41C460C364BEDE:20261130:20270111",
+      "documents": {
+        "detail": {
+          "available": true,
+          "error": null
+        },
+        "statusReport": {
+          "available": true,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
+        "analysisReasons": [
+          "최선순위 설정일자 2023-08-29 확인",
+          "현황조사 임차인·점유관계인 3명 확인",
+          "임차인 전입일 2024-12-05 확인",
+          "최선순위 설정일자 이전 전입 기재 발견",
+          "매각 후 존속권리 관련 기재 있음"
+        ],
+        "assumedAmountLabel": "임차보증금 인수 가능성 있음 — 추가 확인 필요",
+        "rightsAnalysis": {
+          "status": "reviewed",
+          "riskLevel": "high",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2023-08-29",
+          "seniorTenant": "최선순위 설정일자 이전 전입 기재 — 대항력/인수 가능성 추가 확인 필요",
+          "juniorTenant": "최선순위 설정일자 이후 또는 같은 날 전입 기재",
+          "survivingRights": "을구 9번 제3924083호 주택임차권등기(임차권자 권남주)",
+          "assumedAmount": null,
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
+          "reasons": [
+            "최선순위 설정일자 2023-08-29 확인",
+            "현황조사 임차인·점유관계인 3명 확인",
+            "임차인 전입일 2024-12-05 확인",
+            "최선순위 설정일자 이전 전입 기재 발견",
+            "매각 후 존속권리 관련 기재 있음"
+          ],
+          "confidence": "LOW",
+          "assumedAmountLabel": "임차보증금 인수 가능성 있음 — 추가 확인 필요"
+        },
+        "occupancyAnalysis": {
+          "occupant": "임차인 점유",
+          "tenantOpposability": "가능성 있음 — 추가 확인 필요",
+          "evictionRisk": "high",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
+          "reasons": [
+            "현황조사 임차인·점유관계인 3명 확인",
+            "임차인 전입일 2024-12-05 확인",
+            "최선순위 설정일자 이전 전입 기재 발견"
+          ],
+          "confidence": "LOW"
+        },
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T01:57:21.116Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2023.08.29. 근저당권",
+          "benchmarkDate": "2023-08-29",
+          "nonExtinguishedRights": "을구 9번 제3924083호 주택임차권등기(임차권자 권남주)",
+          "specialSaleConditions": null,
+          "occupancySummary": "임차인 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": [
+            {
+              "role": "임차인 또는 점유관계인",
+              "occupancyPart": "1205호",
+              "use": null,
+              "occupancyPeriod": null,
+              "deposit": null,
+              "monthlyRent": null,
+              "moveInDate": "2024-12-05",
+              "fixedDate": null,
+              "distributionRequest": "확인 필요",
+              "comparison": "AFTER"
+            },
+            {
+              "role": "임차인 또는 점유관계인",
+              "occupancyPart": "1205호",
+              "use": null,
+              "occupancyPeriod": null,
+              "deposit": null,
+              "monthlyRent": null,
+              "moveInDate": "2016-10-10",
+              "fixedDate": null,
+              "distributionRequest": "확인 필요",
+              "comparison": "BEFORE"
+            },
+            {
+              "role": "임차인 또는 점유관계인",
+              "occupancyPart": "1205호",
+              "use": null,
+              "occupancyPeriod": null,
+              "deposit": null,
+              "monthlyRent": null,
+              "moveInDate": "2016-10-10",
+              "fixedDate": null,
+              "distributionRequest": "확인 필요",
+              "comparison": "BEFORE"
+            }
+          ]
+        }
+      },
+      "analysisPolicyVersion": 2
+    },
+    "B000212:20250130011319:1": {
+      "itemFingerprint": "d275673737c24f7b499b",
+      "checkedAt": "2026-12-28T01:57:28.527Z",
+      "sourceVersion": null,
+      "documents": {
+        "detail": {
+          "available": false,
+          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+        },
+        "statusReport": {
+          "available": false,
+          "error": null
+        },
+        "saleSpecification": {
+          "available": false,
+          "reason": "공식 뷰어 발급 요청 오류로 직접 저장 불가"
+        },
+        "appraisal": {
+          "available": false,
+          "directUrlAvailable": false,
+          "reason": "직접 URL을 저장하지 않음"
+        }
+      },
+      "analysis": {
+        "analysisStatus": "UNAVAILABLE",
+        "analysisConfidence": "UNAVAILABLE",
+        "analysisReasons": [
+          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+        ],
+        "assumedAmountLabel": "자동 산정 불가",
+        "rightsAnalysis": {
+          "status": "unavailable",
+          "riskLevel": "unknown",
+          "benchmarkRight": null,
+          "benchmarkRightDate": null,
+          "seniorTenant": null,
+          "juniorTenant": null,
+          "survivingRights": null,
+          "assumedAmount": null,
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE",
+          "assumedAmountLabel": "자동 산정 불가"
+        },
+        "occupancyAnalysis": {
+          "occupant": null,
+          "tenantOpposability": null,
+          "evictionRisk": "unknown",
+          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "reasons": [
+            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          ],
+          "confidence": "UNAVAILABLE"
+        },
+        "auctionAnalysisSource": null
+      },
+      "analysisPolicyVersion": 2
+    },
     "B000212:20260130000073:1": {
       "itemFingerprint": "aba61efdff69d43691b2",
-      "checkedAt": "2026-12-27T01:11:20.492Z",
+      "checkedAt": "2026-12-28T01:57:29.919Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -427642,7 +427780,7 @@
     },
     "B000212:20260130000187:1": {
       "itemFingerprint": "d1733a00ddd3e2de3a22",
-      "checkedAt": "2026-12-27T01:11:21.675Z",
+      "checkedAt": "2026-12-28T01:57:31.221Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -427702,7 +427840,7 @@
     },
     "B000212:20260130000197:1": {
       "itemFingerprint": "076dfea546c71915bf6b",
-      "checkedAt": "2026-12-27T01:11:22.877Z",
+      "checkedAt": "2026-12-28T01:57:32.554Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -427762,7 +427900,7 @@
     },
     "B000212:20260130005375:1": {
       "itemFingerprint": "8b8ec393837de2f2303e",
-      "checkedAt": "2026-12-27T01:11:24.058Z",
+      "checkedAt": "2026-12-28T01:57:34.007Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -427822,7 +427960,7 @@
     },
     "B000212:20260130005762:1": {
       "itemFingerprint": "0e60c35e07f81029bef7",
-      "checkedAt": "2026-12-27T01:11:25.236Z",
+      "checkedAt": "2026-12-28T01:57:35.458Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -427882,7 +428020,7 @@
     },
     "B000212:20260130005882:1": {
       "itemFingerprint": "fee4f6a89ad750e88dc4",
-      "checkedAt": "2026-12-27T01:11:26.435Z",
+      "checkedAt": "2026-12-28T01:57:36.796Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -427942,7 +428080,7 @@
     },
     "B000212:20260130006175:1": {
       "itemFingerprint": "1d9043170a48817989ea",
-      "checkedAt": "2026-12-27T01:11:27.629Z",
+      "checkedAt": "2026-12-28T01:57:38.087Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428002,7 +428140,7 @@
     },
     "B000212:20260130006752:1": {
       "itemFingerprint": "941671eb3cac318f6ff4",
-      "checkedAt": "2026-12-27T01:11:28.819Z",
+      "checkedAt": "2026-12-28T01:57:39.376Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428062,7 +428200,7 @@
     },
     "B000212:20260130006797:1": {
       "itemFingerprint": "a38e056cbd3c3a75ec06",
-      "checkedAt": "2026-12-27T01:11:29.999Z",
+      "checkedAt": "2026-12-28T01:57:40.705Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428122,7 +428260,7 @@
     },
     "B000213:20260130010264:1": {
       "itemFingerprint": "3a3e415dde85f4008348",
-      "checkedAt": "2026-12-27T01:11:32.363Z",
+      "checkedAt": "2026-12-28T01:57:43.379Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428182,7 +428320,7 @@
     },
     "B000213:20260130010477:1": {
       "itemFingerprint": "1a4022687f5a220fe663",
-      "checkedAt": "2026-12-27T01:11:33.541Z",
+      "checkedAt": "2026-12-28T01:57:44.660Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428242,7 +428380,7 @@
     },
     "B000213:20260130010531:1": {
       "itemFingerprint": "d671ef248bddbef8a7fa",
-      "checkedAt": "2026-12-27T01:11:34.725Z",
+      "checkedAt": "2026-12-28T01:57:46.016Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428302,7 +428440,7 @@
     },
     "B000213:20260130010549:1": {
       "itemFingerprint": "5b3ce700337c069ca810",
-      "checkedAt": "2026-12-27T01:11:35.915Z",
+      "checkedAt": "2026-12-28T01:57:47.509Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428362,7 +428500,7 @@
     },
     "B000213:20260130010657:1": {
       "itemFingerprint": "bf94b2fbd392cd6e2fdf",
-      "checkedAt": "2026-12-27T01:11:37.096Z",
+      "checkedAt": "2026-12-28T01:57:48.843Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428422,7 +428560,7 @@
     },
     "B000213:20260130010675:1": {
       "itemFingerprint": "377cf6c7589c519114b1",
-      "checkedAt": "2026-12-27T01:11:38.283Z",
+      "checkedAt": "2026-12-28T01:57:50.213Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428482,7 +428620,7 @@
     },
     "B000213:20260130010690:1": {
       "itemFingerprint": "6fe3172851dd3409dd94",
-      "checkedAt": "2026-12-27T01:11:39.467Z",
+      "checkedAt": "2026-12-28T01:57:51.505Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428542,7 +428680,7 @@
     },
     "B000213:20260130010753:5": {
       "itemFingerprint": "548b835dcc2dfd34a834",
-      "checkedAt": "2026-12-27T01:11:40.652Z",
+      "checkedAt": "2026-12-28T01:57:52.817Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428602,7 +428740,7 @@
     },
     "B000213:20260130010791:1": {
       "itemFingerprint": "7fc5d073f90d7c7305c6",
-      "checkedAt": "2026-12-27T01:11:41.835Z",
+      "checkedAt": "2026-12-28T01:57:54.233Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428662,7 +428800,7 @@
     },
     "B000215:20260130050354:1": {
       "itemFingerprint": "176d2f93d14877e0d5ea",
-      "checkedAt": "2026-12-27T01:11:45.403Z",
+      "checkedAt": "2026-12-28T01:57:58.582Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428722,7 +428860,7 @@
     },
     "B000410:20250130001695:1": {
       "itemFingerprint": "05ec655296b1579ec9c4",
-      "checkedAt": "2026-12-27T01:11:46.597Z",
+      "checkedAt": "2026-12-28T01:59:15.035Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428782,7 +428920,7 @@
     },
     "B000410:20250130003745:1": {
       "itemFingerprint": "5c815323cf29c56d7ea1",
-      "checkedAt": "2026-12-27T01:11:47.776Z",
+      "checkedAt": "2026-12-28T01:59:16.300Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428842,7 +428980,7 @@
     },
     "B000410:20250130004236:1": {
       "itemFingerprint": "0976e0dde7a250852b91",
-      "checkedAt": "2026-12-27T01:11:49.011Z",
+      "checkedAt": "2026-12-28T01:59:17.560Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428902,7 +429040,7 @@
     },
     "B000410:20250130004274:1": {
       "itemFingerprint": "a1bc66d8a73166bbd7a5",
-      "checkedAt": "2026-12-27T01:11:50.202Z",
+      "checkedAt": "2026-12-28T01:59:19.269Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -428962,7 +429100,7 @@
     },
     "B000410:20250130004571:1": {
       "itemFingerprint": "fa8c8c2a822e2c2db2d7",
-      "checkedAt": "2026-12-27T01:11:51.382Z",
+      "checkedAt": "2026-12-28T01:59:20.547Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429022,7 +429160,7 @@
     },
     "B000410:20250130004687:1": {
       "itemFingerprint": "7d15638862f00162ead2",
-      "checkedAt": "2026-12-27T01:11:52.564Z",
+      "checkedAt": "2026-12-28T01:59:21.808Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429082,7 +429220,7 @@
     },
     "B000410:20250130005000:1": {
       "itemFingerprint": "b6ff9d830847f7176007",
-      "checkedAt": "2026-12-27T01:11:53.746Z",
+      "checkedAt": "2026-12-28T01:59:23.069Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429142,7 +429280,7 @@
     },
     "B000410:20250130005185:1": {
       "itemFingerprint": "7583d5e8cfdb4d42a0f4",
-      "checkedAt": "2026-12-27T01:11:54.927Z",
+      "checkedAt": "2026-12-28T01:59:24.789Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429202,7 +429340,7 @@
     },
     "B000410:20250130022098:1": {
       "itemFingerprint": "82feb5ff6b8c8e5e115d",
-      "checkedAt": "2026-12-27T01:11:56.109Z",
+      "checkedAt": "2026-12-28T01:59:26.065Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429262,7 +429400,7 @@
     },
     "B000410:20250130022975:1": {
       "itemFingerprint": "a408026aff28c53f059a",
-      "checkedAt": "2026-12-27T01:11:57.295Z",
+      "checkedAt": "2026-12-28T01:59:27.345Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429322,7 +429460,7 @@
     },
     "B000410:20250130022999:1": {
       "itemFingerprint": "a15ff780a560a52726a4",
-      "checkedAt": "2026-12-27T01:11:58.472Z",
+      "checkedAt": "2026-12-28T01:59:28.617Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429382,7 +429520,7 @@
     },
     "B000410:20250130023004:1": {
       "itemFingerprint": "e0c8295cfbb0ba66eb9e",
-      "checkedAt": "2026-12-27T01:11:59.650Z",
+      "checkedAt": "2026-12-28T01:59:30.476Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429442,7 +429580,7 @@
     },
     "B000410:20250130023007:1": {
       "itemFingerprint": "343e4d90dca08a54d842",
-      "checkedAt": "2026-12-27T01:12:00.832Z",
+      "checkedAt": "2026-12-28T01:59:31.744Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429502,7 +429640,7 @@
     },
     "B000410:20250130023023:1": {
       "itemFingerprint": "93d4863d13c7d065a2fb",
-      "checkedAt": "2026-12-27T01:12:02.027Z",
+      "checkedAt": "2026-12-28T01:59:33.014Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429562,7 +429700,7 @@
     },
     "B000410:20250130023059:1": {
       "itemFingerprint": "c523cd43f2c536ec4d12",
-      "checkedAt": "2026-12-27T01:12:03.208Z",
+      "checkedAt": "2026-12-28T01:59:34.273Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429622,7 +429760,7 @@
     },
     "B000410:20250130023069:1": {
       "itemFingerprint": "c4878935f32432fd776f",
-      "checkedAt": "2026-12-27T01:12:04.391Z",
+      "checkedAt": "2026-12-28T01:59:36.017Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429682,7 +429820,7 @@
     },
     "B000410:20250130023112:1": {
       "itemFingerprint": "83bd69847550fe128b28",
-      "checkedAt": "2026-12-27T01:12:05.576Z",
+      "checkedAt": "2026-12-28T01:59:37.277Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429742,7 +429880,7 @@
     },
     "B000410:20250130023157:1": {
       "itemFingerprint": "475ffdfbce1c000ef679",
-      "checkedAt": "2026-12-27T01:12:06.764Z",
+      "checkedAt": "2026-12-28T01:59:38.559Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429802,7 +429940,7 @@
     },
     "B000410:20250130023196:1": {
       "itemFingerprint": "412a7b7944586a57ce83",
-      "checkedAt": "2026-12-27T01:12:07.954Z",
+      "checkedAt": "2026-12-28T01:59:39.819Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429862,7 +430000,7 @@
     },
     "B000410:20250130023253:1": {
       "itemFingerprint": "133df2edd0a231a6ad77",
-      "checkedAt": "2026-12-27T01:12:09.149Z",
+      "checkedAt": "2026-12-28T01:59:41.408Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429922,7 +430060,7 @@
     },
     "B000410:20250130023260:1": {
       "itemFingerprint": "fc674205f5fd61979d07",
-      "checkedAt": "2026-12-27T01:12:10.330Z",
+      "checkedAt": "2026-12-28T01:59:42.683Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -429982,7 +430120,7 @@
     },
     "B000410:20260130010528:1": {
       "itemFingerprint": "89bc0396bcdee62107a5",
-      "checkedAt": "2026-12-27T01:12:12.695Z",
+      "checkedAt": "2026-12-28T01:59:45.296Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -430042,7 +430180,7 @@
     },
     "B000410:20260130010545:1": {
       "itemFingerprint": "aba788ea5885eb63dd2e",
-      "checkedAt": "2026-12-27T01:12:13.873Z",
+      "checkedAt": "2026-12-28T01:59:46.893Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -430102,15 +430240,15 @@
     },
     "B000410:20260130010824:1": {
       "itemFingerprint": "5c01ac520a9aa7fe9d54",
-      "checkedAt": "2026-12-27T01:12:15.091Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T01:59:48.182Z",
+      "sourceVersion": "17A2C16DAC1986DA1CC542F1049A64C5:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430124,53 +430262,74 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2025-04-14 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+          "특별매각조건 또는 물건 비고 기재 있음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2025-04-14",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2025-04-14 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+            "특별매각조건 또는 물건 비고 기재 있음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T01:59:48.182Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "황의순지분:2025.04.14. 압류 김미향지분:2026.05.13.강제경매개시결정",
+          "benchmarkDate": "2025-04-14",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": "주택도시보증공사(양도전:임차인 조정훈)로부터 2026.11.26.자에 ‘임차보증금에 대하여 우선변제권만 주장하고 대항력은 포기하며, 전액을 변제받지 못하더라도 매수인에 대한 잔존 임대차보증금 반환청구권을 포기하고 임차권등기를 말소하는 것에 동의한다.’는 내용의 확약서가 제출됨",
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010989:1": {
       "itemFingerprint": "9360a13f6762715c36db",
-      "checkedAt": "2026-12-27T01:12:16.271Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T01:59:53.072Z",
+      "sourceVersion": "FC85ECCAAC1986DA17F810C7D28F4F38:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430184,53 +430343,74 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2024-07-16 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+          "특별매각조건 또는 물건 비고 기재 있음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2024-07-16",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2024-07-16 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+            "특별매각조건 또는 물건 비고 기재 있음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T01:59:53.072Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "채무자 황의순:2024.7.16.가압류 채무자 김미향:2026.6.11.강제경매개시결정",
+          "benchmarkDate": "2024-07-16",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": "주택도시보증공사(양도전:임차인 문채정)로부터 2026.10.06.자에 ‘임차보증금에 대하여 우선변제권만 주장하고 대항력은 포기하며, 전액을 변제받지 못하더라도 매수인에 대한 잔존 임대차보증금 반환청구권을 포기하고 임차권등기를 말소하는 것에 동의한다.’는 내용의 확약서가 제출됨",
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010990:1": {
       "itemFingerprint": "4cb474cc0891d1549ad1",
-      "checkedAt": "2026-12-27T01:12:17.447Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T01:59:57.807Z",
+      "sourceVersion": "0604EA8DAC1986DB058B98DF2468F43B:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430244,53 +430424,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T01:59:57.807Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010993:1": {
       "itemFingerprint": "e61a33e4bb812ecb7d39",
-      "checkedAt": "2026-12-27T01:12:18.635Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:04.534Z",
+      "sourceVersion": "06331E09AC19861E466DA7002B7F6D06:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430304,53 +430503,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:04.534Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010995:1": {
       "itemFingerprint": "2a43b1c04c294b83fa13",
-      "checkedAt": "2026-12-27T01:12:19.814Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:07.986Z",
+      "sourceVersion": "063F0669AC19861F0264E97BC0804BE4:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430364,53 +430582,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:07.986Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010996:1": {
       "itemFingerprint": "22ac7237661b350200b8",
-      "checkedAt": "2026-12-27T01:12:20.997Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:15.192Z",
+      "sourceVersion": "06D2401FAC19861F0264E97B0B97A276:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430424,53 +430661,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:15.192Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130010997:1": {
       "itemFingerprint": "1390470bf1ec7ddbaea5",
-      "checkedAt": "2026-12-27T01:12:22.183Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:21.534Z",
+      "sourceVersion": "06D95DDAAC19861E466DA7009634AF4E:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430484,53 +430740,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:21.534Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011003:1": {
       "itemFingerprint": "9d2d53a0f0873a17e2a5",
-      "checkedAt": "2026-12-27T01:12:23.363Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:27.797Z",
+      "sourceVersion": "06ECA7EDAC19861E466DA700827E719B:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430544,53 +430819,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:27.797Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011005:1": {
       "itemFingerprint": "4ee5f5115e4c4df06c39",
-      "checkedAt": "2026-12-27T01:12:24.540Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:35.944Z",
+      "sourceVersion": "0734F1D2AC1986DA17F810C741B71D12:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430604,53 +430898,91 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2022-07-19 확인",
+          "현황조사 임차인·점유관계인 1명 확인",
+          "임차인 전입일 2026-02-02 확인",
+          "최선순위 설정일자 이후 또는 같은 날 전입 기재",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "status": "reviewed",
+          "riskLevel": "medium",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2022-07-19",
           "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
+          "juniorTenant": "최선순위 설정일자 이후 또는 같은 날 전입 기재",
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2022-07-19 확인",
+            "현황조사 임차인·점유관계인 1명 확인",
+            "임차인 전입일 2026-02-02 확인",
+            "최선순위 설정일자 이후 또는 같은 날 전입 기재",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "occupant": "임차인 점유",
+          "tenantOpposability": "전입일 비교 결과 추가 확인 필요",
+          "evictionRisk": "high",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인·점유관계인 1명 확인",
+            "임차인 전입일 2026-02-02 확인",
+            "최선순위 설정일자 이후 또는 같은 날 전입 기재"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:35.944Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2022.07.19. 가압류",
+          "benchmarkDate": "2022-07-19",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": "주택도시보증공사(양도전:임차인 안희연)로부터 2026.09.03.자에 ‘임차보증금에 대하여 우선변제권만 주장하고 대항력은 포기하며, 전액을 변제받지 못하더라도 매수인에 대한 잔존 임대차보증금 반환청구권을 포기하고 임차권등기를 말소하는 것에 동의한다.’는 내용의 확약서가 제출됨",
+          "occupancySummary": "임차인 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": [
+            {
+              "role": "임차인 또는 점유관계인",
+              "occupancyPart": null,
+              "use": null,
+              "occupancyPeriod": null,
+              "deposit": null,
+              "monthlyRent": null,
+              "moveInDate": "2026-02-02",
+              "fixedDate": null,
+              "distributionRequest": "확인 필요",
+              "comparison": "AFTER"
+            }
+          ]
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011009:1": {
       "itemFingerprint": "93b76f4e9935bd2e005b",
-      "checkedAt": "2026-12-27T01:12:25.720Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:41.096Z",
+      "sourceVersion": "079F13DCAC1986DA17F810C76FBCF793:20261126:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430664,53 +430996,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2022-12-09 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "매각 후 존속권리 관련 기재 있음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "status": "reviewed",
+          "riskLevel": "high",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2022-12-09",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "매수인에게 대항할 수 있는 을구3번 임차권등기(임대차보증금 390,000,000원, 전입일자 2021.09.06. 확정일자 2021.09.06.)가 있으므로 배당에서 전액 변제되지 아니하면 잔액을 매수인이 인수함",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2022-12-09 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "매각 후 존속권리 관련 기재 있음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:41.096Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2022.12.09. 근저당권",
+          "benchmarkDate": "2022-12-09",
+          "nonExtinguishedRights": "매수인에게 대항할 수 있는 을구3번 임차권등기(임대차보증금 390,000,000원, 전입일자 2021.09.06. 확정일자 2021.09.06.)가 있으므로 배당에서 전액 변제되지 아니하면 잔액을 매수인이 인수함",
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011031:1": {
       "itemFingerprint": "28976c2632c6cda05119",
-      "checkedAt": "2026-12-27T01:12:26.903Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:46.953Z",
+      "sourceVersion": "1A7A46C8AC19861E113610E4CA82B86D:20261127:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430724,53 +431075,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:46.953Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011032:1": {
       "itemFingerprint": "152a5e7ef928080d24a9",
-      "checkedAt": "2026-12-27T01:12:28.080Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:52.207Z",
+      "sourceVersion": "1A853E8BAC19861F2F6132909D62A848:20261127:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430784,53 +431154,74 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2025-04-14 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+          "특별매각조건 또는 물건 비고 기재 있음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2025-04-14",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2025-04-14 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+            "특별매각조건 또는 물건 비고 기재 있음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:52.207Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "황의순지분:2025.04.14. 압류 김미향지분:2026.06.15.강제경매개시결정",
+          "benchmarkDate": "2025-04-14",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": "주택도시보증공사(양도전:임차인 윤승욱)로부터 2026.10.06.자에 ‘임차보증금에 대하여 우선변제권만 주장하고 대항력은 포기하며, 전액을 변제받지 못하더라도 매수인에 대한 잔존 임대차보증금 반환청구권을 포기하고 임차권등기를 말소하는 것에 동의한다.’는 내용의 확약서가 제출됨",
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011034:1": {
       "itemFingerprint": "67dab6d5f30f5024276d",
-      "checkedAt": "2026-12-27T01:12:29.265Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:00:58.723Z",
+      "sourceVersion": "1BD559DCAC19861E113610E4C6376668:20261130:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430844,53 +431235,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:00:58.723Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011035:1": {
       "itemFingerprint": "074c0ed83a068157a2a7",
-      "checkedAt": "2026-12-27T01:12:30.447Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:01:04.356Z",
+      "sourceVersion": "29E69274AC19861E113610E43FC76D58:20261130:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430904,53 +431314,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2020-07-30 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2020-07-30",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2020-07-30 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "소유자 점유",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:01:04.356Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2020.07.30. 근저당권",
+          "benchmarkDate": "2020-07-30",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "소유자 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011037:1": {
       "itemFingerprint": "ace3004b6cba96211ebb",
-      "checkedAt": "2026-12-27T01:12:31.628Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:01:10.687Z",
+      "sourceVersion": "29F6BFC1AC1986DA1CC542F1EA9A0D89:20261130:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -430964,53 +431393,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2026-06-15 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "매각 후 존속권리 관련 기재 있음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "status": "reviewed",
+          "riskLevel": "high",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2026-06-15",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "매수인에게 대항할 수 있는 을구5번 임차권등기(임대차보증금 185,000,000원, 전입일자 2021.12.21. 확정일자 2021.12.01.)가 있으므로 배당에서 전액 변제되지 아니하면 잔액을 매수인이 인수함",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2026-06-15 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "매각 후 존속권리 관련 기재 있음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:01:10.687Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2026.6.15. 강제경매개시결정",
+          "benchmarkDate": "2026-06-15",
+          "nonExtinguishedRights": "매수인에게 대항할 수 있는 을구5번 임차권등기(임대차보증금 185,000,000원, 전입일자 2021.12.21. 확정일자 2021.12.01.)가 있으므로 배당에서 전액 변제되지 아니하면 잔액을 매수인이 인수함",
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011043:1": {
       "itemFingerprint": "1065239bf2b66766bf76",
-      "checkedAt": "2026-12-27T01:12:32.810Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:01:18.096Z",
+      "sourceVersion": "2AEA7F3CAC19861E113610E40CD9AAB6:20261202:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431024,53 +431472,91 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2026-06-15 확인",
+          "현황조사 임차인·점유관계인 1명 확인",
+          "임차인 전입일 2025-12-26 확인",
+          "최선순위 설정일자 이전 전입 기재 발견",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
-        "assumedAmountLabel": "자동 산정 불가",
+        "assumedAmountLabel": "임차보증금 인수 가능성 있음 — 추가 확인 필요",
         "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
-          "seniorTenant": null,
+          "status": "reviewed",
+          "riskLevel": "high",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2026-06-15",
+          "seniorTenant": "최선순위 설정일자 이전 전입 기재 — 대항력/인수 가능성 추가 확인 필요",
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2026-06-15 확인",
+            "현황조사 임차인·점유관계인 1명 확인",
+            "임차인 전입일 2025-12-26 확인",
+            "최선순위 설정일자 이전 전입 기재 발견",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
-          "assumedAmountLabel": "자동 산정 불가"
+          "confidence": "LOW",
+          "assumedAmountLabel": "임차보증금 인수 가능성 있음 — 추가 확인 필요"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
-          "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "occupant": "임차인 점유",
+          "tenantOpposability": "가능성 있음 — 추가 확인 필요",
+          "evictionRisk": "high",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인·점유관계인 1명 확인",
+            "임차인 전입일 2025-12-26 확인",
+            "최선순위 설정일자 이전 전입 기재 발견"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:01:18.096Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2026.06.15.강제경매개시결정",
+          "benchmarkDate": "2026-06-15",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": "주택도시보증공사(양도전:임차인 이혜진)로부터 2026.09.03.자에 ‘임차보증금에 대하여 우선변제권만 주장하고 대항력은 포기하며, 전액을 변제받지 못하더라도 매수인에 대한 잔존 임대차보증금 반환청구권을 포기하고 임차권등기를 말소하는 것에 동의한다.’는 내용의 확약서가 제출됨",
+          "occupancySummary": "임차인 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": [
+            {
+              "role": "임차인 또는 점유관계인",
+              "occupancyPart": null,
+              "use": null,
+              "occupancyPeriod": null,
+              "deposit": null,
+              "monthlyRent": null,
+              "moveInDate": "2025-12-26",
+              "fixedDate": null,
+              "distributionRequest": "확인 필요",
+              "comparison": "BEFORE"
+            }
+          ]
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011076:1": {
       "itemFingerprint": "7a8a75480e11f09f2bd9",
-      "checkedAt": "2026-12-27T01:12:33.994Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:01:24.820Z",
+      "sourceVersion": "2000AFC4AC1986DA1CC542F1DB569C2F:20261130:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431084,53 +431570,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:01:24.820Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011089:1": {
       "itemFingerprint": "65aa39f58d73916deb3c",
-      "checkedAt": "2026-12-27T01:12:35.175Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:01:30.411Z",
+      "sourceVersion": "21163D25AC1986DB6C236397F7FA5784:20261130:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431144,53 +431649,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2025-02-11 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "매각 후 존속권리 관련 기재 있음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "status": "reviewed",
+          "riskLevel": "high",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2025-02-11",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "매수인에게 대항할 수 있는 을구4번 임차권등기(임대차보증금 150,000,000원, 전입일자 2019.10.24. 확정일자 2019.09.23.)가 있으므로 배당에서 전액 변제되지 아니하면 잔액을 매수인이 인수함",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2025-02-11 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "매각 후 존속권리 관련 기재 있음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
           "occupant": null,
-          "tenantOpposability": null,
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:01:30.411Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "박시영 지분:2025.2.11.압류 박봉균 지분:2025.3.12.압류",
+          "benchmarkDate": "2025-02-11",
+          "nonExtinguishedRights": "매수인에게 대항할 수 있는 을구4번 임차권등기(임대차보증금 150,000,000원, 전입일자 2019.10.24. 확정일자 2019.09.23.)가 있으므로 배당에서 전액 변제되지 아니하면 잔액을 매수인이 인수함",
+          "specialSaleConditions": null,
+          "occupancySummary": null,
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011090:1": {
       "itemFingerprint": "e3ab709f0fa6d9293490",
-      "checkedAt": "2026-12-27T01:12:36.355Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:01:35.602Z",
+      "sourceVersion": "21259434AC1986DA1CC542F192FC2499:20261130:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431204,53 +431728,74 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2023-06-07 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+          "특별매각조건 또는 물건 비고 기재 있음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2023-06-07",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2023-06-07 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+            "특별매각조건 또는 물건 비고 기재 있음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:01:35.602Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2023.06.07. 근저당권",
+          "benchmarkDate": "2023-06-07",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": "주택도시보증공사(양도전:임차인 조수진)로부터 2026.10.06.자에 ‘임차보증금에 대하여 우선변제권만 주장하고 대항력은 포기하며, 전액을 변제받지 못하더라도 매수인에 대한 잔존 임대차보증금 반환청구권을 포기하고 임차권등기를 말소하는 것에 동의한다.’는 내용의 확약서가 제출됨",
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011110:1": {
       "itemFingerprint": "235f578094f3f1fc126e",
-      "checkedAt": "2026-12-27T01:12:37.535Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:01:45.945Z",
+      "sourceVersion": "26501734AC1986DA1CC542F120B5A1E6:20261130:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431264,53 +431809,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:01:45.945Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011111:1": {
       "itemFingerprint": "929337d53e44974a6915",
-      "checkedAt": "2026-12-27T01:12:38.719Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:01:51.647Z",
+      "sourceVersion": "306F81C2AC1986DB6C236397378497CE:20261202:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431324,53 +431888,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:01:51.647Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011112:1": {
       "itemFingerprint": "b61c6e7dd650bb9fd0df",
-      "checkedAt": "2026-12-27T01:12:39.897Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:01:57.779Z",
+      "sourceVersion": "87D8FE61AC1986DB35EC223C76F4701A:20261218:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431384,53 +431967,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2026-06-22 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "매각 후 존속권리 관련 기재 있음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "status": "reviewed",
+          "riskLevel": "high",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2026-06-22",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "매수인에게 대항할 수 있는 을구1번 임차권등기(임대차보증금 178,500,000원, 전입일자 2022.08.26. 확정일자 2024.07.26.)가 있으므로 배당에서 전액 변제되지 아니하면 잔액을 매수인이 인수함",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2026-06-22 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "매각 후 존속권리 관련 기재 있음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:01:57.779Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2026.06.22.강제경매개시결정",
+          "benchmarkDate": "2026-06-22",
+          "nonExtinguishedRights": "매수인에게 대항할 수 있는 을구1번 임차권등기(임대차보증금 178,500,000원, 전입일자 2022.08.26. 확정일자 2024.07.26.)가 있으므로 배당에서 전액 변제되지 아니하면 잔액을 매수인이 인수함",
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011188:1": {
       "itemFingerprint": "243e962ce1cc476bd449",
-      "checkedAt": "2026-12-27T01:12:41.125Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:02:03.853Z",
+      "sourceVersion": "30D0FD6EAC1986DA1CC542F1AB3682D6:20261202:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431444,53 +432046,74 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-09-10 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+          "특별매각조건 또는 물건 비고 기재 있음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-09-10",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-09-10 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음",
+            "특별매각조건 또는 물건 비고 기재 있음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:02:03.853Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.09.10. 근저당권",
+          "benchmarkDate": "2019-09-10",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": "주택도시보증공사(양도전:임차인 한임수)로부터 2026.10.06.자에 ‘임차보증금에 대하여 우선변제권만 주장하고 대항력은 포기하며, 전액을 변제받지 못하더라도 매수인에 대한 잔존 임대차보증금 반환청구권을 포기하고 임차권등기를 말소하는 것에 동의한다.’는 내용의 확약서가 제출됨",
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011209:1": {
       "itemFingerprint": "2526cc98b0173f61c1a0",
-      "checkedAt": "2026-12-27T01:12:42.303Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:02:09.444Z",
+      "sourceVersion": "82947CDFAC19861E20F3B6AB4C3D2ECE:20261217:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431504,53 +432127,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:02:09.444Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29.근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000410:20260130011301:1": {
       "itemFingerprint": "b0dca7252b6ebdaec0dc",
-      "checkedAt": "2026-12-27T01:12:43.494Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:02:14.992Z",
+      "sourceVersion": "86C09CEEAC1986DA1A9FB326AEC1C234:20261218:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431564,45 +432206,64 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2019-11-29 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2019-11-29",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2019-11-29 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "점유관계 불명",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:02:14.992Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2019.11.29. 근저당권",
+          "benchmarkDate": "2019-11-29",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "점유관계 불명",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000412:20250130005902:1": {
       "itemFingerprint": "f8824b224940485833de",
-      "checkedAt": "2026-12-27T01:12:44.678Z",
+      "checkedAt": "2026-12-28T02:02:21.960Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -431662,7 +432323,7 @@
     },
     "B000412:20250130006307:1": {
       "itemFingerprint": "6562a5d85253fe99dfdb",
-      "checkedAt": "2026-12-27T01:12:45.904Z",
+      "checkedAt": "2026-12-28T02:02:23.241Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -431722,7 +432383,7 @@
     },
     "B000412:20260130000024:1": {
       "itemFingerprint": "a5fd883ba741d29a0878",
-      "checkedAt": "2026-12-27T01:12:47.081Z",
+      "checkedAt": "2026-12-28T02:02:24.475Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -431782,7 +432443,7 @@
     },
     "B000412:20260130000030:1": {
       "itemFingerprint": "97bab714a959ebc03c31",
-      "checkedAt": "2026-12-27T01:12:48.277Z",
+      "checkedAt": "2026-12-28T02:02:26.165Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -431842,15 +432503,15 @@
     },
     "B000412:20260130000081:1": {
       "itemFingerprint": "d48f5bb30dcd4d4a1690",
-      "checkedAt": "2026-12-27T01:12:49.456Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:02:27.439Z",
+      "sourceVersion": "720B11D1AC19861F1AEE88C5DD45678F:20261211:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -431864,45 +432525,64 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2025-02-21 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2025-02-21",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2025-02-21 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "소유자 점유",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:02:27.439Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2025. 2. 21. 근저당권",
+          "benchmarkDate": "2025-02-21",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "소유자 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005060:1": {
       "itemFingerprint": "205ddb876b451dcfb702",
-      "checkedAt": "2026-12-27T01:12:50.640Z",
+      "checkedAt": "2026-12-28T02:02:32.904Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -431962,7 +432642,7 @@
     },
     "B000412:20260130005104:1": {
       "itemFingerprint": "4aecca04ea7db213cd58",
-      "checkedAt": "2026-12-27T01:12:51.825Z",
+      "checkedAt": "2026-12-28T02:02:34.185Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -432022,15 +432702,15 @@
     },
     "B000412:20260130005197:1": {
       "itemFingerprint": "18ed5bf03535c47160be",
-      "checkedAt": "2026-12-27T01:12:53.005Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:02:35.470Z",
+      "sourceVersion": "4E1CBBE5AC19861F2F613290BE9A2D3B:20261204:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -432044,45 +432724,83 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2021-05-24 확인",
+          "현황조사 임차인·점유관계인 1명 확인",
+          "임차인 전입일 2022-05-22 확인",
+          "최선순위 설정일자 이후 또는 같은 날 전입 기재",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
-          "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "status": "reviewed",
+          "riskLevel": "medium",
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2021-05-24",
           "seniorTenant": null,
-          "juniorTenant": null,
-          "survivingRights": null,
+          "juniorTenant": "최선순위 설정일자 이후 또는 같은 날 전입 기재",
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2021-05-24 확인",
+            "현황조사 임차인·점유관계인 1명 확인",
+            "임차인 전입일 2022-05-22 확인",
+            "최선순위 설정일자 이후 또는 같은 날 전입 기재",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "임차인 점유",
+          "tenantOpposability": "전입일 비교 결과 추가 확인 필요",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인·점유관계인 1명 확인",
+            "임차인 전입일 2022-05-22 확인",
+            "최선순위 설정일자 이후 또는 같은 날 전입 기재"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:02:35.470Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2021.5.24. 근저당",
+          "benchmarkDate": "2021-05-24",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "임차인 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": [
+            {
+              "role": "임차인 또는 점유관계인",
+              "occupancyPart": null,
+              "use": null,
+              "occupancyPeriod": null,
+              "deposit": null,
+              "monthlyRent": null,
+              "moveInDate": "2022-05-22",
+              "fixedDate": null,
+              "distributionRequest": "확인 필요",
+              "comparison": "AFTER"
+            }
+          ]
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005236:1": {
       "itemFingerprint": "6592af2ba37b4f4221a8",
-      "checkedAt": "2026-12-27T01:12:54.189Z",
+      "checkedAt": "2026-12-28T02:02:41.123Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -432142,15 +432860,15 @@
     },
     "B000412:20260130005280:1": {
       "itemFingerprint": "d514f9659207c2233c67",
-      "checkedAt": "2026-12-27T01:12:55.368Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:02:42.409Z",
+      "sourceVersion": "4E1CC13EAC19861F2F613290AFFDB7A0:20261204:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -432164,53 +432882,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2021-03-19 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2021-03-19",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2021-03-19 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "소유자 점유",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:02:42.409Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2021. 3. 19. 근저당",
+          "benchmarkDate": "2021-03-19",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "소유자 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005378:1": {
       "itemFingerprint": "649dd4137cd1681cbab2",
-      "checkedAt": "2026-12-27T01:12:56.549Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:02:46.039Z",
+      "sourceVersion": "7C3DBC23AC1986DA2849321AD20B0E14:20261215:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -432224,53 +432961,72 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2024-11-19 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2024-11-19",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2024-11-19 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
-          "occupant": null,
-          "tenantOpposability": null,
+          "occupant": "소유자 점유",
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:02:46.039Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2024. 11. 19. 근저당권",
+          "benchmarkDate": "2024-11-19",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": "소유자 점유",
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000412:20260130005420:1": {
       "itemFingerprint": "475a154890b11e7a2540",
-      "checkedAt": "2026-12-27T01:12:57.726Z",
-      "sourceVersion": null,
+      "checkedAt": "2026-12-28T02:02:51.591Z",
+      "sourceVersion": "95EDD5F2AC19861E2F990A6D67360953:20261215:20270111",
       "documents": {
         "detail": {
-          "available": false,
-          "error": "사건 상세 응답에 매각물건정보가 없습니다."
+          "available": true,
+          "error": null
         },
         "statusReport": {
-          "available": false,
+          "available": true,
           "error": null
         },
         "saleSpecification": {
@@ -432284,45 +433040,64 @@
         }
       },
       "analysis": {
-        "analysisStatus": "UNAVAILABLE",
-        "analysisConfidence": "UNAVAILABLE",
+        "analysisStatus": "PARTIAL",
+        "analysisConfidence": "LOW",
         "analysisReasons": [
-          "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+          "최선순위 설정일자 2018-03-30 확인",
+          "현황조사 임차인 명세에 별도 기재 없음",
+          "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
         ],
         "assumedAmountLabel": "자동 산정 불가",
         "rightsAnalysis": {
-          "status": "unavailable",
+          "status": "reviewed",
           "riskLevel": "unknown",
-          "benchmarkRight": null,
-          "benchmarkRightDate": null,
+          "benchmarkRight": "최선순위 설정일자 참고정보",
+          "benchmarkRightDate": "2018-03-30",
           "seniorTenant": null,
           "juniorTenant": null,
-          "survivingRights": null,
+          "survivingRights": "현재 확보한 법원 상세정보에 별도 기재 없음",
           "assumedAmount": null,
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "등기부 및 최신 법원 원문 추가 확인 필요",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "최선순위 설정일자 2018-03-30 확인",
+            "현황조사 임차인 명세에 별도 기재 없음",
+            "상세정보에 매각 후 존속권리 관련 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE",
+          "confidence": "LOW",
           "assumedAmountLabel": "자동 산정 불가"
         },
         "occupancyAnalysis": {
           "occupant": null,
-          "tenantOpposability": null,
+          "tenantOpposability": "현재 자료에 별도 임차인 기재 없음",
           "evictionRisk": "unknown",
-          "notes": "법원 상세정보와 현황조사 자료를 확보하지 못했습니다.",
+          "notes": "현황조사 자료만으로 점유관계를 확정할 수 없습니다.",
           "reasons": [
-            "법원 상세정보와 현황조사 자료를 확보하지 못했습니다."
+            "현황조사 임차인 명세에 별도 기재 없음"
           ],
-          "confidence": "UNAVAILABLE"
+          "confidence": "LOW"
         },
-        "auctionAnalysisSource": null
+        "auctionAnalysisSource": {
+          "checkedAt": "2026-12-28T02:02:51.591Z",
+          "sources": {
+            "detail": "AVAILABLE",
+            "statusReport": "AVAILABLE",
+            "saleSpecification": "UNAVAILABLE",
+            "appraisalReport": "AVAILABLE"
+          },
+          "benchmarkReference": "2018. 3. 30. 근저당권",
+          "benchmarkDate": "2018-03-30",
+          "nonExtinguishedRights": null,
+          "specialSaleConditions": null,
+          "occupancySummary": null,
+          "investigationStatus": "확인 필요",
+          "tenants": []
+        }
       },
       "analysisPolicyVersion": 2
     },
     "B000414:20250130101800:1": {
       "itemFingerprint": "68f8d619a4191c3ba1eb",
-      "checkedAt": "2026-12-27T01:13:00.087Z",
+      "checkedAt": "2026-12-28T02:02:58.513Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -432382,7 +433157,7 @@
     },
     "B000414:20260130100217:1": {
       "itemFingerprint": "f98680a0d9fd7df449d5",
-      "checkedAt": "2026-12-27T01:13:02.506Z",
+      "checkedAt": "2026-12-28T02:03:01.087Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -432442,7 +433217,7 @@
     },
     "B000414:20260130100248:1": {
       "itemFingerprint": "3322c82a847e61d6fad2",
-      "checkedAt": "2026-12-27T01:13:03.707Z",
+      "checkedAt": "2026-12-28T02:03:02.343Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -432502,7 +433277,7 @@
     },
     "B000414:20260130100365:1": {
       "itemFingerprint": "7cf5a75253e28c5244e4",
-      "checkedAt": "2026-12-27T01:13:04.889Z",
+      "checkedAt": "2026-12-28T02:03:03.597Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -432562,7 +433337,7 @@
     },
     "B000414:20260130100378:1": {
       "itemFingerprint": "e87ee1b4efc2d0cc40a8",
-      "checkedAt": "2026-12-27T01:13:06.066Z",
+      "checkedAt": "2026-12-28T02:03:05.515Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -432622,7 +433397,7 @@
     },
     "B000414:20260130100393:1": {
       "itemFingerprint": "e0a41f45fcf383a725b6",
-      "checkedAt": "2026-12-27T01:13:07.248Z",
+      "checkedAt": "2026-12-28T02:03:06.777Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -432682,7 +433457,7 @@
     },
     "B000414:20260130100394:1": {
       "itemFingerprint": "cf2f16a65aa4a3e9ab12",
-      "checkedAt": "2026-12-27T01:13:08.433Z",
+      "checkedAt": "2026-12-28T02:03:08.038Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
@@ -432742,7 +433517,7 @@
     },
     "B000414:20260130100404:1": {
       "itemFingerprint": "c53a5410bb2d2171d1ef",
-      "checkedAt": "2026-12-27T01:13:09.613Z",
+      "checkedAt": "2026-12-28T02:03:09.367Z",
       "sourceVersion": null,
       "documents": {
         "detail": {
